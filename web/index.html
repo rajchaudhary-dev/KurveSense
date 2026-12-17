@@ -3,12 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>KurveSense — Drive (Live Bend Warnings)</title>
+  <title>Drive — KurveSense</title>
   <link
     rel="stylesheet"
     href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
     crossorigin=""
   />
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400;500&display=block" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
@@ -19,17 +23,17 @@
       <span id="riderBadge" class="pill hidden">Rider: --</span>
       <span id="modeBadge" class="pill">Mode: Dry (f=0.15)</span>
     </div>
-    <nav>
-      <a href="index.html" class="active">Drive</a>
+    <nav aria-label="Primary pages">
+      <a href="index.html" aria-current="page" class="active">Drive</a>
       <a href="hotspots.html">Hotspots</a>
     </nav>
   </header>
 
   <main>
-    <div id="map"></div>
+    <div id="map" aria-label="Corridor map"></div>
 
-    <aside class="sidebar">
-      <div id="statusCard" class="status-card green">
+    <aside class="sidebar" aria-label="Drive telemetry and controls">
+      <div id="statusCard" class="status-card green" role="status">
         <div class="status-label">Curve Advisory</div>
         <div id="statusHeadline" class="status-headline">Ready</div>
         <div id="statusSub" class="status-sub">Press Play to start trip replay.</div>
@@ -58,35 +62,41 @@
 
       <div class="controls-box">
         <div class="row">
-          <label for="tripSelect" style="font-size:0.8rem;color:var(--muted);">Trip:</label>
+          <label for="tripSelect" class="note" style="min-width:34px;">Trip</label>
           <select id="tripSelect" style="flex:1;"></select>
         </div>
         <div class="row">
           <button id="btnPlay" class="primary">Play</button>
           <button id="btnSpeed">1×</button>
           <button id="btnReset">Reset</button>
-          <button id="btnStartVoice" class="primary">Start voice</button>
+          <button id="btnStartVoice" style="margin-left:auto;">
+            <span class="material-symbols-outlined" aria-hidden="true">volume_up</span>
+            Start voice
+          </button>
         </div>
-        <div id="voiceStatus" class="note">Voice: tap "Start voice" to enable audio &amp; keep screen awake.</div>
-        <input id="tripSlider" type="range" min="0" max="100" value="0" />
+        <div id="voiceStatus" class="note">Tap "Start voice" to enable audio &amp; keep screen awake.</div>
+        <input id="tripSlider" type="range" min="0" max="100" value="0" aria-label="Trip timeline" />
         <div class="row" style="justify-content:space-between;">
-          <span style="font-size:0.8rem;color:var(--muted);">Road Condition:</span>
-          <div class="row">
-            <button id="btnDry" class="toggle-active">Dry</button>
-            <button id="btnWet">Wet</button>
+          <span class="note">Road condition</span>
+          <div class="segmented" role="group" aria-label="Road condition">
+            <button id="btnDry" class="toggle-active" type="button">Dry</button>
+            <button id="btnWet" type="button">Wet</button>
           </div>
         </div>
       </div>
 
       <div class="controls-box">
         <div class="row" style="justify-content:space-between;">
-          <span style="font-size:0.82rem;font-weight:600;">Create Trip (Route + Simulate)</span>
-          <button id="btnCreateTrip">Create trip</button>
+          <div>
+            <div class="section-title">Create trip</div>
+            <div class="note">Route &amp; simulate on road graph</div>
+          </div>
+          <button id="btnCreateTrip" type="button">Create trip</button>
         </div>
-        <div id="createTripBox" style="display:none;flex-direction:column;gap:0.5rem;">
+        <div id="createTripBox" style="display:none;flex-direction:column;gap:8px;">
           <div id="createStatus" class="note">Click Start point on map (within 100 m of a road).</div>
           <div class="row">
-            <label for="createRiderSelect" style="font-size:0.8rem;color:var(--muted);">Rider:</label>
+            <label for="createRiderSelect" class="note">Rider</label>
             <select id="createRiderSelect" style="flex:1;">
               <option value="normal">Normal (70% mix)</option>
               <option value="late_braker">Late braker (20% mix)</option>
@@ -102,7 +112,8 @@
       </div>
 
       <div class="controls-box">
-        <div style="font-size:0.8rem;color:var(--muted);">Upload GPS Trip (CSV or GPX)</div>
+        <div class="section-title">Upload GPS trip</div>
+        <div class="note">CSV or GPX trace</div>
         <input id="fileInput" type="file" accept=".csv,.gpx" />
         <div id="roadInfo" class="note">Road: --</div>
         <div class="note">

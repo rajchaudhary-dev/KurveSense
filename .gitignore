@@ -8,6 +8,7 @@ __pycache__/
 
 # ECC/OpenCode agent bundle (not part of project)
 .opencode/
+.agents/
 
 # OSM cache (large files, can be regenerated with `python -m prep.fetch`)
 prep/cache/
