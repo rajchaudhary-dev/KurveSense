@@ -1,0 +1,98 @@
+{
+  "district": {
+    "name": "Ambedkar Nagar",
+    "state": "Uttar Pradesh",
+    "country": "India"
+  },
+  "overpass_urls": [
+    "https://overpass-api.de/api/interpreter",
+    "https://overpass.kumi.systems/api/interpreter"
+  ],
+  "main_road_classes": ["trunk", "primary", "secondary", "tertiary"],
+  "side_road_classes": ["unclassified", "residential"],
+  "assumed_desired_speeds_kmh": {
+    "trunk": 80,
+    "primary": 70,
+    "secondary": 60,
+    "tertiary": 50
+  },
+  "resample_step_m": 10.0,
+  "circle_point_offset": 3,
+  "wide_bend_circle_point_offset": 5,
+  "wide_bend_threshold_m": 150.0,
+  "median_smoothing_window": 5,
+  "wide_bend_smoothing_window": 7,
+  "bend_span_bridge_gap_samples": 2,
+  "bend_max_radius_m": 500.0,
+  "bend_min_deflection_deg": 15.0,
+  "junction_turn_suppress_radius_m": 20.0,
+  "voice_lead_time_s": 8.0,
+  "voice_combine_window_s": 8.0,
+  "low_confidence_node_spacing_m": 50.0,
+  "low_confidence_single_vertex_share": 0.65,
+  "low_confidence_single_vertex_min_deg": 15.0,
+  "superelevation_e": 0.0,
+  "bend_friction_f": {
+    "dry": 0.15,
+    "wet": 0.10
+  },
+  "braking_friction": {
+    "dry": 0.35,
+    "wet": 0.25
+  },
+  "reaction_time_s": 2.5,
+  "blind_bend_clearance_m": 5.0,
+  "warning_decel_thresholds_ms2": {
+    "amber": 1.5,
+    "red": 3.0
+  },
+  "hard_braking_threshold_ms2": 3.0,
+  "hotspot_min_vehicles": 3,
+  "hotspot_radius_m": 50.0,
+  "hotspot_window_days": 30,
+  "district_accel_ms2": 0.8,
+  "district_decel_ms2": 1.5,
+  "simulator": {
+    "seed": 42,
+    "normal_accel_ms2": 0.8,
+    "normal_decel_ms2": 1.5,
+    "late_braker_decel_range_ms2": [3.0, 4.5],
+    "rider_mix": {
+      "normal": 0.70,
+      "late_braker": 0.20,
+      "overspeeder": 0.10
+    },
+    "normal_bend_factor_range": [0.85, 1.00],
+    "overspeeder_bend_factor_range": [1.20, 1.60],
+    "gps_pos_noise_m": 1.2,
+    "gps_speed_noise_kmh": 0.8
+  },
+  "context_multipliers": {
+    "school_within_150m": 1.3,
+    "school_radius_m": 150.0,
+    "village": 1.2,
+    "village_radius_m": 300.0,
+    "junction": 1.2,
+    "junction_radius_m": 100.0,
+    "cap": 1.5
+  },
+  "notes": {
+    "assumed_desired_speeds_kmh": "ASSUMPTION: Assumed desired operating speeds by road class, not legal speed limits. OSM maxspeed is used where tagged.",
+    "bend_min_deflection_deg": "ASSUMPTION: Require at least 25 deg direction change to classify a curve as a bend.",
+    "voice_lead_time_s": "ASSUMPTION: Announce hazards at least 8 s ahead (or earlier if braking requires it).",
+    "median_smoothing_window": "ASSUMPTION: 5-sample median window (50 m span at 10 m spacing) to suppress vertex jitter.",
+    "low_confidence_single_vertex": "ASSUMPTION: Flags a bend if a single original OSM vertex accounts for >= 65% of total deflection and >= 15 deg.",
+    "superelevation_e": "ASSUMPTION: Flat road assumed (e = 0) because OSM does not provide banking.",
+    "bend_friction_f.dry": "TODO-VERIFY: Side friction factor 0.15 from IRC/AASHTO range.",
+    "bend_friction_f.wet": "ASSUMPTION: Reduced side friction for wet mode.",
+    "braking_friction.dry": "TODO-VERIFY: Longitudinal braking friction 0.35.",
+    "braking_friction.wet": "ASSUMPTION: Reduced longitudinal braking friction for wet mode.",
+    "reaction_time_s": "TODO-VERIFY: Driver perception-reaction time 2.5 s.",
+    "blind_bend_clearance_m": "ASSUMPTION: 5 m lateral sight clearance inside the bend.",
+    "hard_braking_threshold_ms2": "ASSUMPTION: 3.0 m/s^2 deceleration threshold for hard braking.",
+    "district_accel_ms2": "ASSUMPTION: 0.8 m/s^2 acceleration for district speed profile.",
+    "district_decel_ms2": "ASSUMPTION: 1.5 m/s^2 deceleration for district speed profile.",
+    "simulator": "ASSUMPTION: Rider mix (70/20/10), speed factors, and accel/decel rates for simulated fleet.",
+    "context_multipliers": "ASSUMPTION: Heuristic weights for inspection ordering only."
+  }
+}

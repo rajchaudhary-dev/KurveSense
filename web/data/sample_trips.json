@@ -1,0 +1,3331 @@
+{
+  "simulated": true,
+  "trips": [
+    {
+      "trip_id": "sim_demo_1_normal",
+      "vehicle_id": "SIM-VEH-01",
+      "rider_type": "normal",
+      "label": "tertiary \u2014 Normal (tertiary)",
+      "corridor_id": "c_906144236",
+      "simulated": true,
+      "points": [
+        {
+          "timestamp": "2026-12-17T09:00:00+00:00",
+          "lat": 26.446201,
+          "lon": 82.290913,
+          "speed_kmh": 43.6,
+          "clean_speed_kmh": 42.85,
+          "dist_m": 30.0
+        },
+        {
+          "timestamp": "2026-12-17T09:00:01+00:00",
+          "lat": 26.446294,
+          "lon": 82.290836,
+          "speed_kmh": 43.0,
+          "clean_speed_kmh": 42.85,
+          "dist_m": 41.9
+        },
+        {
+          "timestamp": "2026-12-17T09:00:02+00:00",
+          "lat": 26.446353,
+          "lon": 82.290733,
+          "speed_kmh": 43.2,
+          "clean_speed_kmh": 42.85,
+          "dist_m": 53.8
+        },
+        {
+          "timestamp": "2026-12-17T09:00:03+00:00",
+          "lat": 26.44642,
+          "lon": 82.290666,
+          "speed_kmh": 42.7,
+          "clean_speed_kmh": 42.85,
+          "dist_m": 65.7
+        },
+        {
+          "timestamp": "2026-12-17T09:00:04+00:00",
+          "lat": 26.446497,
+          "lon": 82.290553,
+          "speed_kmh": 44.3,
+          "clean_speed_kmh": 42.85,
+          "dist_m": 77.6
+        },
+        {
+          "timestamp": "2026-12-17T09:00:05+00:00",
+          "lat": 26.446599,
+          "lon": 82.290516,
+          "speed_kmh": 42.2,
+          "clean_speed_kmh": 42.85,
+          "dist_m": 89.5
+        },
+        {
+          "timestamp": "2026-12-17T09:00:06+00:00",
+          "lat": 26.446722,
+          "lon": 82.290483,
+          "speed_kmh": 44.4,
+          "clean_speed_kmh": 44.61,
+          "dist_m": 101.4
+        },
+        {
+          "timestamp": "2026-12-17T09:00:07+00:00",
+          "lat": 26.446814,
+          "lon": 82.29041,
+          "speed_kmh": 48.3,
+          "clean_speed_kmh": 47.4,
+          "dist_m": 113.8
+        },
+        {
+          "timestamp": "2026-12-17T09:00:08+00:00",
+          "lat": 26.446887,
+          "lon": 82.290322,
+          "speed_kmh": 49.9,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 127.0
+        },
+        {
+          "timestamp": "2026-12-17T09:00:09+00:00",
+          "lat": 26.447018,
+          "lon": 82.290256,
+          "speed_kmh": 49.9,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 140.9
+        },
+        {
+          "timestamp": "2026-12-17T09:00:10+00:00",
+          "lat": 26.447103,
+          "lon": 82.290169,
+          "speed_kmh": 48.8,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 154.8
+        },
+        {
+          "timestamp": "2026-12-17T09:00:11+00:00",
+          "lat": 26.447197,
+          "lon": 82.290094,
+          "speed_kmh": 49.4,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 168.6
+        },
+        {
+          "timestamp": "2026-12-17T09:00:12+00:00",
+          "lat": 26.447316,
+          "lon": 82.290038,
+          "speed_kmh": 45.1,
+          "clean_speed_kmh": 45.21,
+          "dist_m": 182.5
+        },
+        {
+          "timestamp": "2026-12-17T09:00:13+00:00",
+          "lat": 26.447407,
+          "lon": 82.289963,
+          "speed_kmh": 39.8,
+          "clean_speed_kmh": 39.44,
+          "dist_m": 195.1
+        },
+        {
+          "timestamp": "2026-12-17T09:00:14+00:00",
+          "lat": 26.447504,
+          "lon": 82.289894,
+          "speed_kmh": 33.1,
+          "clean_speed_kmh": 33.64,
+          "dist_m": 206.0
+        },
+        {
+          "timestamp": "2026-12-17T09:00:15+00:00",
+          "lat": 26.447562,
+          "lon": 82.289856,
+          "speed_kmh": 34.3,
+          "clean_speed_kmh": 33.64,
+          "dist_m": 215.4
+        },
+        {
+          "timestamp": "2026-12-17T09:00:16+00:00",
+          "lat": 26.44763,
+          "lon": 82.289824,
+          "speed_kmh": 33.3,
+          "clean_speed_kmh": 33.64,
+          "dist_m": 224.7
+        },
+        {
+          "timestamp": "2026-12-17T09:00:17+00:00",
+          "lat": 26.447713,
+          "lon": 82.289766,
+          "speed_kmh": 33.2,
+          "clean_speed_kmh": 33.64,
+          "dist_m": 234.1
+        },
+        {
+          "timestamp": "2026-12-17T09:00:18+00:00",
+          "lat": 26.447809,
+          "lon": 82.289701,
+          "speed_kmh": 33.0,
+          "clean_speed_kmh": 33.64,
+          "dist_m": 243.4
+        },
+        {
+          "timestamp": "2026-12-17T09:00:19+00:00",
+          "lat": 26.447842,
+          "lon": 82.289654,
+          "speed_kmh": 32.2,
+          "clean_speed_kmh": 33.64,
+          "dist_m": 252.8
+        },
+        {
+          "timestamp": "2026-12-17T09:00:20+00:00",
+          "lat": 26.447901,
+          "lon": 82.2896,
+          "speed_kmh": 34.3,
+          "clean_speed_kmh": 33.64,
+          "dist_m": 262.1
+        },
+        {
+          "timestamp": "2026-12-17T09:00:21+00:00",
+          "lat": 26.447952,
+          "lon": 82.289521,
+          "speed_kmh": 34.2,
+          "clean_speed_kmh": 33.64,
+          "dist_m": 271.5
+        },
+        {
+          "timestamp": "2026-12-17T09:00:22+00:00",
+          "lat": 26.447988,
+          "lon": 82.289461,
+          "speed_kmh": 33.2,
+          "clean_speed_kmh": 33.64,
+          "dist_m": 280.8
+        },
+        {
+          "timestamp": "2026-12-17T09:00:23+00:00",
+          "lat": 26.448011,
+          "lon": 82.289369,
+          "speed_kmh": 34.7,
+          "clean_speed_kmh": 33.64,
+          "dist_m": 290.1
+        },
+        {
+          "timestamp": "2026-12-17T09:00:24+00:00",
+          "lat": 26.448061,
+          "lon": 82.289256,
+          "speed_kmh": 33.7,
+          "clean_speed_kmh": 33.64,
+          "dist_m": 299.5
+        },
+        {
+          "timestamp": "2026-12-17T09:00:25+00:00",
+          "lat": 26.448086,
+          "lon": 82.289192,
+          "speed_kmh": 36.1,
+          "clean_speed_kmh": 35.09,
+          "dist_m": 308.8
+        },
+        {
+          "timestamp": "2026-12-17T09:00:26+00:00",
+          "lat": 26.448108,
+          "lon": 82.289094,
+          "speed_kmh": 38.4,
+          "clean_speed_kmh": 37.86,
+          "dist_m": 318.6
+        },
+        {
+          "timestamp": "2026-12-17T09:00:27+00:00",
+          "lat": 26.44814,
+          "lon": 82.289025,
+          "speed_kmh": 40.6,
+          "clean_speed_kmh": 40.64,
+          "dist_m": 329.1
+        },
+        {
+          "timestamp": "2026-12-17T09:00:28+00:00",
+          "lat": 26.448178,
+          "lon": 82.288882,
+          "speed_kmh": 42.4,
+          "clean_speed_kmh": 43.43,
+          "dist_m": 340.4
+        },
+        {
+          "timestamp": "2026-12-17T09:00:29+00:00",
+          "lat": 26.448205,
+          "lon": 82.288745,
+          "speed_kmh": 46.4,
+          "clean_speed_kmh": 46.22,
+          "dist_m": 352.4
+        },
+        {
+          "timestamp": "2026-12-17T09:00:30+00:00",
+          "lat": 26.448264,
+          "lon": 82.288607,
+          "speed_kmh": 46.9,
+          "clean_speed_kmh": 49.01,
+          "dist_m": 365.3
+        },
+        {
+          "timestamp": "2026-12-17T09:00:31+00:00",
+          "lat": 26.448262,
+          "lon": 82.288496,
+          "speed_kmh": 49.9,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 378.9
+        },
+        {
+          "timestamp": "2026-12-17T09:00:32+00:00",
+          "lat": 26.448261,
+          "lon": 82.28836,
+          "speed_kmh": 49.4,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 392.8
+        },
+        {
+          "timestamp": "2026-12-17T09:00:33+00:00",
+          "lat": 26.448287,
+          "lon": 82.288222,
+          "speed_kmh": 49.7,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 406.7
+        },
+        {
+          "timestamp": "2026-12-17T09:00:34+00:00",
+          "lat": 26.448315,
+          "lon": 82.288075,
+          "speed_kmh": 51.6,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 420.6
+        },
+        {
+          "timestamp": "2026-12-17T09:00:35+00:00",
+          "lat": 26.448349,
+          "lon": 82.287948,
+          "speed_kmh": 50.9,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 434.5
+        },
+        {
+          "timestamp": "2026-12-17T09:00:36+00:00",
+          "lat": 26.448432,
+          "lon": 82.287845,
+          "speed_kmh": 50.5,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 448.3
+        },
+        {
+          "timestamp": "2026-12-17T09:00:37+00:00",
+          "lat": 26.448467,
+          "lon": 82.287707,
+          "speed_kmh": 49.2,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 462.2
+        },
+        {
+          "timestamp": "2026-12-17T09:00:38+00:00",
+          "lat": 26.448557,
+          "lon": 82.287608,
+          "speed_kmh": 48.7,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 476.1
+        },
+        {
+          "timestamp": "2026-12-17T09:00:39+00:00",
+          "lat": 26.448623,
+          "lon": 82.287486,
+          "speed_kmh": 50.0,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 490.0
+        },
+        {
+          "timestamp": "2026-12-17T09:00:40+00:00",
+          "lat": 26.44871,
+          "lon": 82.287386,
+          "speed_kmh": 51.5,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 503.9
+        },
+        {
+          "timestamp": "2026-12-17T09:00:41+00:00",
+          "lat": 26.448798,
+          "lon": 82.287275,
+          "speed_kmh": 49.4,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 517.8
+        },
+        {
+          "timestamp": "2026-12-17T09:00:42+00:00",
+          "lat": 26.448895,
+          "lon": 82.287218,
+          "speed_kmh": 50.3,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 531.7
+        },
+        {
+          "timestamp": "2026-12-17T09:00:43+00:00",
+          "lat": 26.448978,
+          "lon": 82.287102,
+          "speed_kmh": 50.0,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 545.6
+        },
+        {
+          "timestamp": "2026-12-17T09:00:44+00:00",
+          "lat": 26.449056,
+          "lon": 82.287011,
+          "speed_kmh": 50.6,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 559.5
+        },
+        {
+          "timestamp": "2026-12-17T09:00:45+00:00",
+          "lat": 26.449142,
+          "lon": 82.286909,
+          "speed_kmh": 49.8,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 573.3
+        },
+        {
+          "timestamp": "2026-12-17T09:00:46+00:00",
+          "lat": 26.449197,
+          "lon": 82.286783,
+          "speed_kmh": 50.2,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 587.2
+        },
+        {
+          "timestamp": "2026-12-17T09:00:47+00:00",
+          "lat": 26.449247,
+          "lon": 82.286658,
+          "speed_kmh": 49.5,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 601.1
+        },
+        {
+          "timestamp": "2026-12-17T09:00:48+00:00",
+          "lat": 26.449331,
+          "lon": 82.286501,
+          "speed_kmh": 49.5,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 615.0
+        },
+        {
+          "timestamp": "2026-12-17T09:00:49+00:00",
+          "lat": 26.44936,
+          "lon": 82.286388,
+          "speed_kmh": 50.0,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 628.9
+        },
+        {
+          "timestamp": "2026-12-17T09:00:50+00:00",
+          "lat": 26.449457,
+          "lon": 82.286295,
+          "speed_kmh": 49.5,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 642.8
+        },
+        {
+          "timestamp": "2026-12-17T09:00:51+00:00",
+          "lat": 26.44953,
+          "lon": 82.286184,
+          "speed_kmh": 50.3,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 656.7
+        },
+        {
+          "timestamp": "2026-12-17T09:00:52+00:00",
+          "lat": 26.449604,
+          "lon": 82.286075,
+          "speed_kmh": 51.3,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 670.6
+        },
+        {
+          "timestamp": "2026-12-17T09:00:53+00:00",
+          "lat": 26.449696,
+          "lon": 82.28596,
+          "speed_kmh": 50.3,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 684.5
+        },
+        {
+          "timestamp": "2026-12-17T09:00:54+00:00",
+          "lat": 26.449762,
+          "lon": 82.285862,
+          "speed_kmh": 51.3,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 698.3
+        },
+        {
+          "timestamp": "2026-12-17T09:00:55+00:00",
+          "lat": 26.449838,
+          "lon": 82.28578,
+          "speed_kmh": 49.6,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 712.2
+        },
+        {
+          "timestamp": "2026-12-17T09:00:56+00:00",
+          "lat": 26.449912,
+          "lon": 82.285659,
+          "speed_kmh": 50.1,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 726.1
+        },
+        {
+          "timestamp": "2026-12-17T09:00:57+00:00",
+          "lat": 26.449995,
+          "lon": 82.285548,
+          "speed_kmh": 50.4,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 740.0
+        },
+        {
+          "timestamp": "2026-12-17T09:00:58+00:00",
+          "lat": 26.450025,
+          "lon": 82.285388,
+          "speed_kmh": 48.9,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 753.9
+        },
+        {
+          "timestamp": "2026-12-17T09:00:59+00:00",
+          "lat": 26.450028,
+          "lon": 82.285239,
+          "speed_kmh": 50.5,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 767.8
+        },
+        {
+          "timestamp": "2026-12-17T09:01:00+00:00",
+          "lat": 26.450068,
+          "lon": 82.285122,
+          "speed_kmh": 50.0,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 781.7
+        },
+        {
+          "timestamp": "2026-12-17T09:01:01+00:00",
+          "lat": 26.450078,
+          "lon": 82.28501,
+          "speed_kmh": 50.3,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 795.6
+        },
+        {
+          "timestamp": "2026-12-17T09:01:02+00:00",
+          "lat": 26.450142,
+          "lon": 82.284871,
+          "speed_kmh": 50.8,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 809.5
+        },
+        {
+          "timestamp": "2026-12-17T09:01:03+00:00",
+          "lat": 26.450193,
+          "lon": 82.284739,
+          "speed_kmh": 49.2,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 823.3
+        },
+        {
+          "timestamp": "2026-12-17T09:01:04+00:00",
+          "lat": 26.450246,
+          "lon": 82.28466,
+          "speed_kmh": 49.2,
+          "clean_speed_kmh": 48.07,
+          "dist_m": 837.2
+        },
+        {
+          "timestamp": "2026-12-17T09:01:05+00:00",
+          "lat": 26.450299,
+          "lon": 82.284466,
+          "speed_kmh": 41.6,
+          "clean_speed_kmh": 42.32,
+          "dist_m": 850.6
+        },
+        {
+          "timestamp": "2026-12-17T09:01:06+00:00",
+          "lat": 26.450332,
+          "lon": 82.284391,
+          "speed_kmh": 36.7,
+          "clean_speed_kmh": 36.53,
+          "dist_m": 862.3
+        },
+        {
+          "timestamp": "2026-12-17T09:01:07+00:00",
+          "lat": 26.450363,
+          "lon": 82.284301,
+          "speed_kmh": 30.9,
+          "clean_speed_kmh": 30.65,
+          "dist_m": 872.5
+        },
+        {
+          "timestamp": "2026-12-17T09:01:08+00:00",
+          "lat": 26.45038,
+          "lon": 82.284218,
+          "speed_kmh": 28.5,
+          "clean_speed_kmh": 28.34,
+          "dist_m": 881.0
+        },
+        {
+          "timestamp": "2026-12-17T09:01:09+00:00",
+          "lat": 26.450379,
+          "lon": 82.284121,
+          "speed_kmh": 29.3,
+          "clean_speed_kmh": 28.34,
+          "dist_m": 888.9
+        },
+        {
+          "timestamp": "2026-12-17T09:01:10+00:00",
+          "lat": 26.450423,
+          "lon": 82.284074,
+          "speed_kmh": 28.2,
+          "clean_speed_kmh": 28.34,
+          "dist_m": 896.7
+        },
+        {
+          "timestamp": "2026-12-17T09:01:11+00:00",
+          "lat": 26.450432,
+          "lon": 82.283975,
+          "speed_kmh": 30.4,
+          "clean_speed_kmh": 28.34,
+          "dist_m": 904.6
+        },
+        {
+          "timestamp": "2026-12-17T09:01:12+00:00",
+          "lat": 26.450442,
+          "lon": 82.28389,
+          "speed_kmh": 28.3,
+          "clean_speed_kmh": 28.34,
+          "dist_m": 912.5
+        },
+        {
+          "timestamp": "2026-12-17T09:01:13+00:00",
+          "lat": 26.450443,
+          "lon": 82.28382,
+          "speed_kmh": 27.9,
+          "clean_speed_kmh": 28.34,
+          "dist_m": 920.4
+        },
+        {
+          "timestamp": "2026-12-17T09:01:14+00:00",
+          "lat": 26.450459,
+          "lon": 82.28375,
+          "speed_kmh": 28.7,
+          "clean_speed_kmh": 28.34,
+          "dist_m": 928.2
+        },
+        {
+          "timestamp": "2026-12-17T09:01:15+00:00",
+          "lat": 26.450482,
+          "lon": 82.283667,
+          "speed_kmh": 29.3,
+          "clean_speed_kmh": 28.34,
+          "dist_m": 936.1
+        },
+        {
+          "timestamp": "2026-12-17T09:01:16+00:00",
+          "lat": 26.45048,
+          "lon": 82.283586,
+          "speed_kmh": 29.6,
+          "clean_speed_kmh": 28.34,
+          "dist_m": 944.0
+        },
+        {
+          "timestamp": "2026-12-17T09:01:17+00:00",
+          "lat": 26.45049,
+          "lon": 82.28353,
+          "speed_kmh": 29.4,
+          "clean_speed_kmh": 28.34,
+          "dist_m": 951.9
+        },
+        {
+          "timestamp": "2026-12-17T09:01:18+00:00",
+          "lat": 26.450456,
+          "lon": 82.283431,
+          "speed_kmh": 27.5,
+          "clean_speed_kmh": 28.34,
+          "dist_m": 959.7
+        },
+        {
+          "timestamp": "2026-12-17T09:01:19+00:00",
+          "lat": 26.450415,
+          "lon": 82.283387,
+          "speed_kmh": 28.1,
+          "clean_speed_kmh": 28.34,
+          "dist_m": 967.6
+        },
+        {
+          "timestamp": "2026-12-17T09:01:20+00:00",
+          "lat": 26.450337,
+          "lon": 82.283358,
+          "speed_kmh": 27.4,
+          "clean_speed_kmh": 28.34,
+          "dist_m": 975.5
+        },
+        {
+          "timestamp": "2026-12-17T09:01:21+00:00",
+          "lat": 26.450277,
+          "lon": 82.28334,
+          "speed_kmh": 29.0,
+          "clean_speed_kmh": 28.34,
+          "dist_m": 983.3
+        },
+        {
+          "timestamp": "2026-12-17T09:01:22+00:00",
+          "lat": 26.45021,
+          "lon": 82.2833,
+          "speed_kmh": 25.6,
+          "clean_speed_kmh": 28.34,
+          "dist_m": 991.2
+        },
+        {
+          "timestamp": "2026-12-17T09:01:23+00:00",
+          "lat": 26.450152,
+          "lon": 82.283282,
+          "speed_kmh": 30.1,
+          "clean_speed_kmh": 30.14,
+          "dist_m": 999.1
+        },
+        {
+          "timestamp": "2026-12-17T09:01:24+00:00",
+          "lat": 26.450086,
+          "lon": 82.283242,
+          "speed_kmh": 34.4,
+          "clean_speed_kmh": 32.9,
+          "dist_m": 1007.5
+        },
+        {
+          "timestamp": "2026-12-17T09:01:25+00:00",
+          "lat": 26.450011,
+          "lon": 82.283191,
+          "speed_kmh": 35.1,
+          "clean_speed_kmh": 35.66,
+          "dist_m": 1016.6
+        },
+        {
+          "timestamp": "2026-12-17T09:01:26+00:00",
+          "lat": 26.449941,
+          "lon": 82.28317,
+          "speed_kmh": 38.1,
+          "clean_speed_kmh": 38.44,
+          "dist_m": 1026.5
+        },
+        {
+          "timestamp": "2026-12-17T09:01:27+00:00",
+          "lat": 26.449854,
+          "lon": 82.283093,
+          "speed_kmh": 41.1,
+          "clean_speed_kmh": 41.22,
+          "dist_m": 1037.2
+        },
+        {
+          "timestamp": "2026-12-17T09:01:28+00:00",
+          "lat": 26.449747,
+          "lon": 82.28308,
+          "speed_kmh": 43.6,
+          "clean_speed_kmh": 44.0,
+          "dist_m": 1048.6
+        },
+        {
+          "timestamp": "2026-12-17T09:01:29+00:00",
+          "lat": 26.449653,
+          "lon": 82.28302,
+          "speed_kmh": 46.6,
+          "clean_speed_kmh": 46.79,
+          "dist_m": 1060.9
+        },
+        {
+          "timestamp": "2026-12-17T09:01:30+00:00",
+          "lat": 26.449547,
+          "lon": 82.282947,
+          "speed_kmh": 49.0,
+          "clean_speed_kmh": 49.59,
+          "dist_m": 1073.9
+        },
+        {
+          "timestamp": "2026-12-17T09:01:31+00:00",
+          "lat": 26.449421,
+          "lon": 82.282875,
+          "speed_kmh": 49.2,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1087.6
+        },
+        {
+          "timestamp": "2026-12-17T09:01:32+00:00",
+          "lat": 26.449339,
+          "lon": 82.282818,
+          "speed_kmh": 49.9,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1101.5
+        },
+        {
+          "timestamp": "2026-12-17T09:01:33+00:00",
+          "lat": 26.449221,
+          "lon": 82.282791,
+          "speed_kmh": 49.1,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1115.4
+        },
+        {
+          "timestamp": "2026-12-17T09:01:34+00:00",
+          "lat": 26.44909,
+          "lon": 82.282751,
+          "speed_kmh": 50.0,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1129.3
+        },
+        {
+          "timestamp": "2026-12-17T09:01:35+00:00",
+          "lat": 26.448963,
+          "lon": 82.282714,
+          "speed_kmh": 48.9,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1143.2
+        },
+        {
+          "timestamp": "2026-12-17T09:01:36+00:00",
+          "lat": 26.448855,
+          "lon": 82.282691,
+          "speed_kmh": 49.2,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1157.1
+        },
+        {
+          "timestamp": "2026-12-17T09:01:37+00:00",
+          "lat": 26.448718,
+          "lon": 82.282668,
+          "speed_kmh": 50.0,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1171.0
+        },
+        {
+          "timestamp": "2026-12-17T09:01:38+00:00",
+          "lat": 26.448574,
+          "lon": 82.282676,
+          "speed_kmh": 48.5,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1184.9
+        },
+        {
+          "timestamp": "2026-12-17T09:01:39+00:00",
+          "lat": 26.44846,
+          "lon": 82.282637,
+          "speed_kmh": 49.8,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1198.7
+        },
+        {
+          "timestamp": "2026-12-17T09:01:40+00:00",
+          "lat": 26.448348,
+          "lon": 82.282638,
+          "speed_kmh": 51.1,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1212.6
+        },
+        {
+          "timestamp": "2026-12-17T09:01:41+00:00",
+          "lat": 26.448231,
+          "lon": 82.282612,
+          "speed_kmh": 48.7,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1226.5
+        },
+        {
+          "timestamp": "2026-12-17T09:01:42+00:00",
+          "lat": 26.4481,
+          "lon": 82.28263,
+          "speed_kmh": 51.1,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1240.4
+        },
+        {
+          "timestamp": "2026-12-17T09:01:43+00:00",
+          "lat": 26.447978,
+          "lon": 82.282666,
+          "speed_kmh": 49.5,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1254.3
+        },
+        {
+          "timestamp": "2026-12-17T09:01:44+00:00",
+          "lat": 26.447845,
+          "lon": 82.282686,
+          "speed_kmh": 51.4,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1268.2
+        },
+        {
+          "timestamp": "2026-12-17T09:01:45+00:00",
+          "lat": 26.447748,
+          "lon": 82.282715,
+          "speed_kmh": 49.8,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1282.1
+        },
+        {
+          "timestamp": "2026-12-17T09:01:46+00:00",
+          "lat": 26.447605,
+          "lon": 82.282753,
+          "speed_kmh": 49.9,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1296.0
+        },
+        {
+          "timestamp": "2026-12-17T09:01:47+00:00",
+          "lat": 26.447501,
+          "lon": 82.282718,
+          "speed_kmh": 49.4,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1309.9
+        },
+        {
+          "timestamp": "2026-12-17T09:01:48+00:00",
+          "lat": 26.447351,
+          "lon": 82.282695,
+          "speed_kmh": 49.9,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1323.7
+        },
+        {
+          "timestamp": "2026-12-17T09:01:49+00:00",
+          "lat": 26.447266,
+          "lon": 82.282652,
+          "speed_kmh": 51.0,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1337.6
+        },
+        {
+          "timestamp": "2026-12-17T09:01:50+00:00",
+          "lat": 26.447126,
+          "lon": 82.282587,
+          "speed_kmh": 50.4,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1351.5
+        },
+        {
+          "timestamp": "2026-12-17T09:01:51+00:00",
+          "lat": 26.447009,
+          "lon": 82.282519,
+          "speed_kmh": 51.3,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1365.4
+        },
+        {
+          "timestamp": "2026-12-17T09:01:52+00:00",
+          "lat": 26.446902,
+          "lon": 82.28248,
+          "speed_kmh": 50.2,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1379.3
+        },
+        {
+          "timestamp": "2026-12-17T09:01:53+00:00",
+          "lat": 26.446802,
+          "lon": 82.282439,
+          "speed_kmh": 48.4,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1393.2
+        },
+        {
+          "timestamp": "2026-12-17T09:01:54+00:00",
+          "lat": 26.446682,
+          "lon": 82.282378,
+          "speed_kmh": 48.2,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1407.1
+        },
+        {
+          "timestamp": "2026-12-17T09:01:55+00:00",
+          "lat": 26.44652,
+          "lon": 82.282372,
+          "speed_kmh": 49.6,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1421.0
+        },
+        {
+          "timestamp": "2026-12-17T09:01:56+00:00",
+          "lat": 26.44644,
+          "lon": 82.282356,
+          "speed_kmh": 50.9,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1434.9
+        },
+        {
+          "timestamp": "2026-12-17T09:01:57+00:00",
+          "lat": 26.446297,
+          "lon": 82.282341,
+          "speed_kmh": 50.4,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1448.7
+        },
+        {
+          "timestamp": "2026-12-17T09:01:58+00:00",
+          "lat": 26.44618,
+          "lon": 82.282287,
+          "speed_kmh": 49.6,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1462.6
+        },
+        {
+          "timestamp": "2026-12-17T09:01:59+00:00",
+          "lat": 26.446038,
+          "lon": 82.282301,
+          "speed_kmh": 49.9,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1476.5
+        },
+        {
+          "timestamp": "2026-12-17T09:02:00+00:00",
+          "lat": 26.445921,
+          "lon": 82.282258,
+          "speed_kmh": 50.0,
+          "clean_speed_kmh": 49.99,
+          "dist_m": 1490.4
+        },
+        {
+          "timestamp": "2026-12-17T09:02:01+00:00",
+          "lat": 26.445813,
+          "lon": 82.282254,
+          "speed_kmh": 44.5,
+          "clean_speed_kmh": 44.92,
+          "dist_m": 1504.3
+        },
+        {
+          "timestamp": "2026-12-17T09:02:02+00:00",
+          "lat": 26.445673,
+          "lon": 82.282233,
+          "speed_kmh": 43.8,
+          "clean_speed_kmh": 44.17,
+          "dist_m": 1516.8
+        },
+        {
+          "timestamp": "2026-12-17T09:02:03+00:00",
+          "lat": 26.445599,
+          "lon": 82.282192,
+          "speed_kmh": 44.7,
+          "clean_speed_kmh": 44.17,
+          "dist_m": 1529.0
+        },
+        {
+          "timestamp": "2026-12-17T09:02:04+00:00",
+          "lat": 26.445487,
+          "lon": 82.28216,
+          "speed_kmh": 44.9,
+          "clean_speed_kmh": 44.17,
+          "dist_m": 1541.3
+        },
+        {
+          "timestamp": "2026-12-17T09:02:05+00:00",
+          "lat": 26.445373,
+          "lon": 82.282109,
+          "speed_kmh": 44.8,
+          "clean_speed_kmh": 44.17,
+          "dist_m": 1553.6
+        },
+        {
+          "timestamp": "2026-12-17T09:02:06+00:00",
+          "lat": 26.445287,
+          "lon": 82.282051,
+          "speed_kmh": 44.1,
+          "clean_speed_kmh": 44.17,
+          "dist_m": 1565.9
+        },
+        {
+          "timestamp": "2026-12-17T09:02:07+00:00",
+          "lat": 26.445164,
+          "lon": 82.282004,
+          "speed_kmh": 46.0,
+          "clean_speed_kmh": 45.13,
+          "dist_m": 1578.1
+        },
+        {
+          "timestamp": "2026-12-17T09:02:08+00:00",
+          "lat": 26.445069,
+          "lon": 82.281922,
+          "speed_kmh": 47.4,
+          "clean_speed_kmh": 47.92,
+          "dist_m": 1590.7
+        },
+        {
+          "timestamp": "2026-12-17T09:02:09+00:00",
+          "lat": 26.444986,
+          "lon": 82.28186,
+          "speed_kmh": 50.0,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1604.0
+        },
+        {
+          "timestamp": "2026-12-17T09:02:10+00:00",
+          "lat": 26.444888,
+          "lon": 82.281795,
+          "speed_kmh": 49.0,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1617.9
+        },
+        {
+          "timestamp": "2026-12-17T09:02:11+00:00",
+          "lat": 26.444757,
+          "lon": 82.281721,
+          "speed_kmh": 50.2,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1631.8
+        },
+        {
+          "timestamp": "2026-12-17T09:02:12+00:00",
+          "lat": 26.444669,
+          "lon": 82.28167,
+          "speed_kmh": 51.2,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1645.6
+        },
+        {
+          "timestamp": "2026-12-17T09:02:13+00:00",
+          "lat": 26.444545,
+          "lon": 82.281597,
+          "speed_kmh": 50.3,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1659.5
+        },
+        {
+          "timestamp": "2026-12-17T09:02:14+00:00",
+          "lat": 26.444428,
+          "lon": 82.281535,
+          "speed_kmh": 49.2,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1673.4
+        },
+        {
+          "timestamp": "2026-12-17T09:02:15+00:00",
+          "lat": 26.444316,
+          "lon": 82.281513,
+          "speed_kmh": 48.8,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1687.3
+        },
+        {
+          "timestamp": "2026-12-17T09:02:16+00:00",
+          "lat": 26.444209,
+          "lon": 82.281438,
+          "speed_kmh": 50.6,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1701.2
+        },
+        {
+          "timestamp": "2026-12-17T09:02:17+00:00",
+          "lat": 26.444067,
+          "lon": 82.281381,
+          "speed_kmh": 50.2,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1715.1
+        },
+        {
+          "timestamp": "2026-12-17T09:02:18+00:00",
+          "lat": 26.443975,
+          "lon": 82.281346,
+          "speed_kmh": 49.6,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1729.0
+        },
+        {
+          "timestamp": "2026-12-17T09:02:19+00:00",
+          "lat": 26.443843,
+          "lon": 82.281308,
+          "speed_kmh": 45.1,
+          "clean_speed_kmh": 45.99,
+          "dist_m": 1742.9
+        },
+        {
+          "timestamp": "2026-12-17T09:02:20+00:00",
+          "lat": 26.443749,
+          "lon": 82.281294,
+          "speed_kmh": 41.6,
+          "clean_speed_kmh": 40.23,
+          "dist_m": 1755.6
+        },
+        {
+          "timestamp": "2026-12-17T09:02:21+00:00",
+          "lat": 26.443635,
+          "lon": 82.281277,
+          "speed_kmh": 39.7,
+          "clean_speed_kmh": 40.05,
+          "dist_m": 1766.8
+        },
+        {
+          "timestamp": "2026-12-17T09:02:22+00:00",
+          "lat": 26.443539,
+          "lon": 82.281251,
+          "speed_kmh": 41.0,
+          "clean_speed_kmh": 40.05,
+          "dist_m": 1777.9
+        },
+        {
+          "timestamp": "2026-12-17T09:02:23+00:00",
+          "lat": 26.443445,
+          "lon": 82.281236,
+          "speed_kmh": 40.2,
+          "clean_speed_kmh": 40.05,
+          "dist_m": 1789.1
+        },
+        {
+          "timestamp": "2026-12-17T09:02:24+00:00",
+          "lat": 26.44333,
+          "lon": 82.281224,
+          "speed_kmh": 40.4,
+          "clean_speed_kmh": 40.05,
+          "dist_m": 1800.2
+        },
+        {
+          "timestamp": "2026-12-17T09:02:25+00:00",
+          "lat": 26.443265,
+          "lon": 82.281149,
+          "speed_kmh": 40.0,
+          "clean_speed_kmh": 40.05,
+          "dist_m": 1811.3
+        },
+        {
+          "timestamp": "2026-12-17T09:02:26+00:00",
+          "lat": 26.443162,
+          "lon": 82.281126,
+          "speed_kmh": 39.1,
+          "clean_speed_kmh": 40.05,
+          "dist_m": 1822.4
+        }
+      ]
+    },
+    {
+      "trip_id": "sim_demo_2_overspeeder",
+      "vehicle_id": "SIM-VEH-02",
+      "rider_type": "overspeeder",
+      "label": "tertiary \u2014 Overspeeder (tertiary)",
+      "corridor_id": "c_906144236",
+      "simulated": true,
+      "points": [
+        {
+          "timestamp": "2026-12-17T09:15:00+00:00",
+          "lat": 26.446213,
+          "lon": 82.290911,
+          "speed_kmh": 55.1,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 30.0
+        },
+        {
+          "timestamp": "2026-12-17T09:15:01+00:00",
+          "lat": 26.446321,
+          "lon": 82.290803,
+          "speed_kmh": 55.1,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 45.3
+        },
+        {
+          "timestamp": "2026-12-17T09:15:02+00:00",
+          "lat": 26.446389,
+          "lon": 82.290672,
+          "speed_kmh": 54.5,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 60.6
+        },
+        {
+          "timestamp": "2026-12-17T09:15:03+00:00",
+          "lat": 26.446498,
+          "lon": 82.29059,
+          "speed_kmh": 54.9,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 75.8
+        },
+        {
+          "timestamp": "2026-12-17T09:15:04+00:00",
+          "lat": 26.446609,
+          "lon": 82.290519,
+          "speed_kmh": 54.9,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 91.1
+        },
+        {
+          "timestamp": "2026-12-17T09:15:05+00:00",
+          "lat": 26.446755,
+          "lon": 82.290445,
+          "speed_kmh": 54.9,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 106.4
+        },
+        {
+          "timestamp": "2026-12-17T09:15:06+00:00",
+          "lat": 26.446846,
+          "lon": 82.290361,
+          "speed_kmh": 55.5,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 121.7
+        },
+        {
+          "timestamp": "2026-12-17T09:15:07+00:00",
+          "lat": 26.446981,
+          "lon": 82.290284,
+          "speed_kmh": 53.5,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 136.9
+        },
+        {
+          "timestamp": "2026-12-17T09:15:08+00:00",
+          "lat": 26.447077,
+          "lon": 82.290218,
+          "speed_kmh": 54.4,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 152.2
+        },
+        {
+          "timestamp": "2026-12-17T09:15:09+00:00",
+          "lat": 26.447189,
+          "lon": 82.29013,
+          "speed_kmh": 54.9,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 167.5
+        },
+        {
+          "timestamp": "2026-12-17T09:15:10+00:00",
+          "lat": 26.447305,
+          "lon": 82.290029,
+          "speed_kmh": 56.1,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 182.8
+        },
+        {
+          "timestamp": "2026-12-17T09:15:11+00:00",
+          "lat": 26.447408,
+          "lon": 82.289959,
+          "speed_kmh": 53.8,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 198.1
+        },
+        {
+          "timestamp": "2026-12-17T09:15:12+00:00",
+          "lat": 26.44753,
+          "lon": 82.289868,
+          "speed_kmh": 54.7,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 213.3
+        },
+        {
+          "timestamp": "2026-12-17T09:15:13+00:00",
+          "lat": 26.447676,
+          "lon": 82.289794,
+          "speed_kmh": 54.8,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 228.6
+        },
+        {
+          "timestamp": "2026-12-17T09:15:14+00:00",
+          "lat": 26.447782,
+          "lon": 82.289725,
+          "speed_kmh": 56.0,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 243.9
+        },
+        {
+          "timestamp": "2026-12-17T09:15:15+00:00",
+          "lat": 26.447896,
+          "lon": 82.289616,
+          "speed_kmh": 54.6,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 259.2
+        },
+        {
+          "timestamp": "2026-12-17T09:15:16+00:00",
+          "lat": 26.447964,
+          "lon": 82.289494,
+          "speed_kmh": 54.9,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 274.4
+        },
+        {
+          "timestamp": "2026-12-17T09:15:17+00:00",
+          "lat": 26.448037,
+          "lon": 82.289345,
+          "speed_kmh": 56.1,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 289.7
+        },
+        {
+          "timestamp": "2026-12-17T09:15:18+00:00",
+          "lat": 26.448084,
+          "lon": 82.289216,
+          "speed_kmh": 55.7,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 305.0
+        },
+        {
+          "timestamp": "2026-12-17T09:15:19+00:00",
+          "lat": 26.448123,
+          "lon": 82.289079,
+          "speed_kmh": 55.2,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 320.3
+        },
+        {
+          "timestamp": "2026-12-17T09:15:20+00:00",
+          "lat": 26.448164,
+          "lon": 82.288932,
+          "speed_kmh": 54.2,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 335.6
+        },
+        {
+          "timestamp": "2026-12-17T09:15:21+00:00",
+          "lat": 26.448184,
+          "lon": 82.288776,
+          "speed_kmh": 55.0,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 350.8
+        },
+        {
+          "timestamp": "2026-12-17T09:15:22+00:00",
+          "lat": 26.448254,
+          "lon": 82.288633,
+          "speed_kmh": 55.1,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 366.1
+        },
+        {
+          "timestamp": "2026-12-17T09:15:23+00:00",
+          "lat": 26.448264,
+          "lon": 82.288488,
+          "speed_kmh": 54.2,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 381.4
+        },
+        {
+          "timestamp": "2026-12-17T09:15:24+00:00",
+          "lat": 26.44827,
+          "lon": 82.288307,
+          "speed_kmh": 53.9,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 396.7
+        },
+        {
+          "timestamp": "2026-12-17T09:15:25+00:00",
+          "lat": 26.448294,
+          "lon": 82.28818,
+          "speed_kmh": 55.5,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 411.9
+        },
+        {
+          "timestamp": "2026-12-17T09:15:26+00:00",
+          "lat": 26.44834,
+          "lon": 82.288024,
+          "speed_kmh": 55.8,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 427.2
+        },
+        {
+          "timestamp": "2026-12-17T09:15:27+00:00",
+          "lat": 26.448381,
+          "lon": 82.287876,
+          "speed_kmh": 54.6,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 442.5
+        },
+        {
+          "timestamp": "2026-12-17T09:15:28+00:00",
+          "lat": 26.448462,
+          "lon": 82.287733,
+          "speed_kmh": 56.0,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 457.8
+        },
+        {
+          "timestamp": "2026-12-17T09:15:29+00:00",
+          "lat": 26.448522,
+          "lon": 82.287622,
+          "speed_kmh": 55.9,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 473.1
+        },
+        {
+          "timestamp": "2026-12-17T09:15:30+00:00",
+          "lat": 26.448616,
+          "lon": 82.287475,
+          "speed_kmh": 55.1,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 488.3
+        },
+        {
+          "timestamp": "2026-12-17T09:15:31+00:00",
+          "lat": 26.448721,
+          "lon": 82.287383,
+          "speed_kmh": 55.8,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 503.6
+        },
+        {
+          "timestamp": "2026-12-17T09:15:32+00:00",
+          "lat": 26.448799,
+          "lon": 82.287275,
+          "speed_kmh": 54.7,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 518.9
+        },
+        {
+          "timestamp": "2026-12-17T09:15:33+00:00",
+          "lat": 26.44889,
+          "lon": 82.287172,
+          "speed_kmh": 56.1,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 534.2
+        },
+        {
+          "timestamp": "2026-12-17T09:15:34+00:00",
+          "lat": 26.449017,
+          "lon": 82.28709,
+          "speed_kmh": 54.1,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 549.4
+        },
+        {
+          "timestamp": "2026-12-17T09:15:35+00:00",
+          "lat": 26.449125,
+          "lon": 82.286993,
+          "speed_kmh": 55.2,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 564.7
+        },
+        {
+          "timestamp": "2026-12-17T09:15:36+00:00",
+          "lat": 26.44917,
+          "lon": 82.28683,
+          "speed_kmh": 55.3,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 580.0
+        },
+        {
+          "timestamp": "2026-12-17T09:15:37+00:00",
+          "lat": 26.44923,
+          "lon": 82.286687,
+          "speed_kmh": 55.9,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 595.3
+        },
+        {
+          "timestamp": "2026-12-17T09:15:38+00:00",
+          "lat": 26.449302,
+          "lon": 82.286537,
+          "speed_kmh": 56.3,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 610.6
+        },
+        {
+          "timestamp": "2026-12-17T09:15:39+00:00",
+          "lat": 26.449333,
+          "lon": 82.286408,
+          "speed_kmh": 54.8,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 625.8
+        },
+        {
+          "timestamp": "2026-12-17T09:15:40+00:00",
+          "lat": 26.449435,
+          "lon": 82.286293,
+          "speed_kmh": 52.9,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 641.1
+        },
+        {
+          "timestamp": "2026-12-17T09:15:41+00:00",
+          "lat": 26.449547,
+          "lon": 82.286188,
+          "speed_kmh": 54.1,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 656.4
+        },
+        {
+          "timestamp": "2026-12-17T09:15:42+00:00",
+          "lat": 26.4496,
+          "lon": 82.286069,
+          "speed_kmh": 55.5,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 671.7
+        },
+        {
+          "timestamp": "2026-12-17T09:15:43+00:00",
+          "lat": 26.449724,
+          "lon": 82.285951,
+          "speed_kmh": 55.2,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 686.9
+        },
+        {
+          "timestamp": "2026-12-17T09:15:44+00:00",
+          "lat": 26.449797,
+          "lon": 82.285832,
+          "speed_kmh": 54.6,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 702.2
+        },
+        {
+          "timestamp": "2026-12-17T09:15:45+00:00",
+          "lat": 26.449884,
+          "lon": 82.285703,
+          "speed_kmh": 54.9,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 717.5
+        },
+        {
+          "timestamp": "2026-12-17T09:15:46+00:00",
+          "lat": 26.449974,
+          "lon": 82.285605,
+          "speed_kmh": 54.6,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 732.8
+        },
+        {
+          "timestamp": "2026-12-17T09:15:47+00:00",
+          "lat": 26.450042,
+          "lon": 82.285471,
+          "speed_kmh": 54.1,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 748.1
+        },
+        {
+          "timestamp": "2026-12-17T09:15:48+00:00",
+          "lat": 26.450011,
+          "lon": 82.285335,
+          "speed_kmh": 54.4,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 763.3
+        },
+        {
+          "timestamp": "2026-12-17T09:15:49+00:00",
+          "lat": 26.450044,
+          "lon": 82.285194,
+          "speed_kmh": 56.1,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 778.6
+        },
+        {
+          "timestamp": "2026-12-17T09:15:50+00:00",
+          "lat": 26.450066,
+          "lon": 82.285028,
+          "speed_kmh": 55.1,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 793.9
+        },
+        {
+          "timestamp": "2026-12-17T09:15:51+00:00",
+          "lat": 26.450118,
+          "lon": 82.284869,
+          "speed_kmh": 53.6,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 809.2
+        },
+        {
+          "timestamp": "2026-12-17T09:15:52+00:00",
+          "lat": 26.450194,
+          "lon": 82.284736,
+          "speed_kmh": 55.3,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 824.4
+        },
+        {
+          "timestamp": "2026-12-17T09:15:53+00:00",
+          "lat": 26.450233,
+          "lon": 82.28459,
+          "speed_kmh": 54.2,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 839.7
+        },
+        {
+          "timestamp": "2026-12-17T09:15:54+00:00",
+          "lat": 26.450284,
+          "lon": 82.284446,
+          "speed_kmh": 53.2,
+          "clean_speed_kmh": 53.41,
+          "dist_m": 855.0
+        },
+        {
+          "timestamp": "2026-12-17T09:15:55+00:00",
+          "lat": 26.450336,
+          "lon": 82.284314,
+          "speed_kmh": 47.5,
+          "clean_speed_kmh": 47.71,
+          "dist_m": 869.8
+        },
+        {
+          "timestamp": "2026-12-17T09:15:56+00:00",
+          "lat": 26.450387,
+          "lon": 82.28418,
+          "speed_kmh": 45.5,
+          "clean_speed_kmh": 45.13,
+          "dist_m": 883.1
+        },
+        {
+          "timestamp": "2026-12-17T09:15:57+00:00",
+          "lat": 26.450426,
+          "lon": 82.284071,
+          "speed_kmh": 43.8,
+          "clean_speed_kmh": 45.13,
+          "dist_m": 895.6
+        },
+        {
+          "timestamp": "2026-12-17T09:15:58+00:00",
+          "lat": 26.450448,
+          "lon": 82.283942,
+          "speed_kmh": 45.6,
+          "clean_speed_kmh": 45.13,
+          "dist_m": 908.2
+        },
+        {
+          "timestamp": "2026-12-17T09:15:59+00:00",
+          "lat": 26.450456,
+          "lon": 82.283802,
+          "speed_kmh": 46.1,
+          "clean_speed_kmh": 45.13,
+          "dist_m": 920.7
+        },
+        {
+          "timestamp": "2026-12-17T09:16:00+00:00",
+          "lat": 26.450471,
+          "lon": 82.283695,
+          "speed_kmh": 45.5,
+          "clean_speed_kmh": 45.13,
+          "dist_m": 933.2
+        },
+        {
+          "timestamp": "2026-12-17T09:16:01+00:00",
+          "lat": 26.450497,
+          "lon": 82.283575,
+          "speed_kmh": 45.2,
+          "clean_speed_kmh": 45.13,
+          "dist_m": 945.8
+        },
+        {
+          "timestamp": "2026-12-17T09:16:02+00:00",
+          "lat": 26.450461,
+          "lon": 82.283455,
+          "speed_kmh": 45.0,
+          "clean_speed_kmh": 45.13,
+          "dist_m": 958.3
+        },
+        {
+          "timestamp": "2026-12-17T09:16:03+00:00",
+          "lat": 26.45038,
+          "lon": 82.283395,
+          "speed_kmh": 45.0,
+          "clean_speed_kmh": 45.13,
+          "dist_m": 970.8
+        },
+        {
+          "timestamp": "2026-12-17T09:16:04+00:00",
+          "lat": 26.450288,
+          "lon": 82.283323,
+          "speed_kmh": 44.4,
+          "clean_speed_kmh": 45.13,
+          "dist_m": 983.4
+        },
+        {
+          "timestamp": "2026-12-17T09:16:05+00:00",
+          "lat": 26.450165,
+          "lon": 82.283294,
+          "speed_kmh": 44.7,
+          "clean_speed_kmh": 45.57,
+          "dist_m": 995.9
+        },
+        {
+          "timestamp": "2026-12-17T09:16:06+00:00",
+          "lat": 26.45007,
+          "lon": 82.283239,
+          "speed_kmh": 48.6,
+          "clean_speed_kmh": 48.36,
+          "dist_m": 1008.6
+        },
+        {
+          "timestamp": "2026-12-17T09:16:07+00:00",
+          "lat": 26.449956,
+          "lon": 82.28319,
+          "speed_kmh": 51.5,
+          "clean_speed_kmh": 51.16,
+          "dist_m": 1022.0
+        },
+        {
+          "timestamp": "2026-12-17T09:16:08+00:00",
+          "lat": 26.449859,
+          "lon": 82.283103,
+          "speed_kmh": 54.5,
+          "clean_speed_kmh": 53.96,
+          "dist_m": 1036.2
+        },
+        {
+          "timestamp": "2026-12-17T09:16:09+00:00",
+          "lat": 26.449727,
+          "lon": 82.283053,
+          "speed_kmh": 54.4,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1051.2
+        },
+        {
+          "timestamp": "2026-12-17T09:16:10+00:00",
+          "lat": 26.449608,
+          "lon": 82.282974,
+          "speed_kmh": 55.0,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1066.5
+        },
+        {
+          "timestamp": "2026-12-17T09:16:11+00:00",
+          "lat": 26.449466,
+          "lon": 82.282907,
+          "speed_kmh": 55.1,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1081.8
+        },
+        {
+          "timestamp": "2026-12-17T09:16:12+00:00",
+          "lat": 26.449348,
+          "lon": 82.282825,
+          "speed_kmh": 54.9,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1097.0
+        },
+        {
+          "timestamp": "2026-12-17T09:16:13+00:00",
+          "lat": 26.449239,
+          "lon": 82.282762,
+          "speed_kmh": 55.7,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1112.3
+        },
+        {
+          "timestamp": "2026-12-17T09:16:14+00:00",
+          "lat": 26.449087,
+          "lon": 82.282745,
+          "speed_kmh": 54.2,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1127.6
+        },
+        {
+          "timestamp": "2026-12-17T09:16:15+00:00",
+          "lat": 26.448938,
+          "lon": 82.282712,
+          "speed_kmh": 55.1,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1142.9
+        },
+        {
+          "timestamp": "2026-12-17T09:16:16+00:00",
+          "lat": 26.448825,
+          "lon": 82.282699,
+          "speed_kmh": 54.6,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1158.1
+        },
+        {
+          "timestamp": "2026-12-17T09:16:17+00:00",
+          "lat": 26.448696,
+          "lon": 82.282671,
+          "speed_kmh": 55.9,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1173.4
+        },
+        {
+          "timestamp": "2026-12-17T09:16:18+00:00",
+          "lat": 26.448548,
+          "lon": 82.282654,
+          "speed_kmh": 54.6,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1188.7
+        },
+        {
+          "timestamp": "2026-12-17T09:16:19+00:00",
+          "lat": 26.448435,
+          "lon": 82.282641,
+          "speed_kmh": 54.7,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1204.0
+        },
+        {
+          "timestamp": "2026-12-17T09:16:20+00:00",
+          "lat": 26.448272,
+          "lon": 82.282615,
+          "speed_kmh": 53.3,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1219.3
+        },
+        {
+          "timestamp": "2026-12-17T09:16:21+00:00",
+          "lat": 26.44813,
+          "lon": 82.282628,
+          "speed_kmh": 54.0,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1234.5
+        },
+        {
+          "timestamp": "2026-12-17T09:16:22+00:00",
+          "lat": 26.447996,
+          "lon": 82.282616,
+          "speed_kmh": 55.5,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1249.8
+        },
+        {
+          "timestamp": "2026-12-17T09:16:23+00:00",
+          "lat": 26.447858,
+          "lon": 82.282667,
+          "speed_kmh": 55.1,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1265.1
+        },
+        {
+          "timestamp": "2026-12-17T09:16:24+00:00",
+          "lat": 26.447748,
+          "lon": 82.282717,
+          "speed_kmh": 55.6,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1280.4
+        },
+        {
+          "timestamp": "2026-12-17T09:16:25+00:00",
+          "lat": 26.447595,
+          "lon": 82.282751,
+          "speed_kmh": 54.9,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1295.6
+        },
+        {
+          "timestamp": "2026-12-17T09:16:26+00:00",
+          "lat": 26.447468,
+          "lon": 82.282732,
+          "speed_kmh": 53.9,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1310.9
+        },
+        {
+          "timestamp": "2026-12-17T09:16:27+00:00",
+          "lat": 26.447341,
+          "lon": 82.282685,
+          "speed_kmh": 54.7,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1326.2
+        },
+        {
+          "timestamp": "2026-12-17T09:16:28+00:00",
+          "lat": 26.447228,
+          "lon": 82.282618,
+          "speed_kmh": 55.2,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1341.5
+        },
+        {
+          "timestamp": "2026-12-17T09:16:29+00:00",
+          "lat": 26.447096,
+          "lon": 82.282559,
+          "speed_kmh": 56.7,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1356.8
+        },
+        {
+          "timestamp": "2026-12-17T09:16:30+00:00",
+          "lat": 26.446968,
+          "lon": 82.282524,
+          "speed_kmh": 54.1,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1372.0
+        },
+        {
+          "timestamp": "2026-12-17T09:16:31+00:00",
+          "lat": 26.44682,
+          "lon": 82.282495,
+          "speed_kmh": 54.7,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1387.3
+        },
+        {
+          "timestamp": "2026-12-17T09:16:32+00:00",
+          "lat": 26.446722,
+          "lon": 82.282386,
+          "speed_kmh": 55.3,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1402.6
+        },
+        {
+          "timestamp": "2026-12-17T09:16:33+00:00",
+          "lat": 26.446575,
+          "lon": 82.28234,
+          "speed_kmh": 55.4,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1417.9
+        },
+        {
+          "timestamp": "2026-12-17T09:16:34+00:00",
+          "lat": 26.446423,
+          "lon": 82.282331,
+          "speed_kmh": 54.4,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1433.1
+        },
+        {
+          "timestamp": "2026-12-17T09:16:35+00:00",
+          "lat": 26.4463,
+          "lon": 82.282308,
+          "speed_kmh": 54.6,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1448.4
+        },
+        {
+          "timestamp": "2026-12-17T09:16:36+00:00",
+          "lat": 26.446153,
+          "lon": 82.282313,
+          "speed_kmh": 53.6,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1463.7
+        },
+        {
+          "timestamp": "2026-12-17T09:16:37+00:00",
+          "lat": 26.446042,
+          "lon": 82.282273,
+          "speed_kmh": 54.5,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1479.0
+        },
+        {
+          "timestamp": "2026-12-17T09:16:38+00:00",
+          "lat": 26.445896,
+          "lon": 82.282291,
+          "speed_kmh": 54.1,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1494.3
+        },
+        {
+          "timestamp": "2026-12-17T09:16:39+00:00",
+          "lat": 26.445756,
+          "lon": 82.282241,
+          "speed_kmh": 54.1,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1509.5
+        },
+        {
+          "timestamp": "2026-12-17T09:16:40+00:00",
+          "lat": 26.44561,
+          "lon": 82.282244,
+          "speed_kmh": 55.5,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1524.8
+        },
+        {
+          "timestamp": "2026-12-17T09:16:41+00:00",
+          "lat": 26.445489,
+          "lon": 82.282186,
+          "speed_kmh": 54.2,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1540.1
+        },
+        {
+          "timestamp": "2026-12-17T09:16:42+00:00",
+          "lat": 26.445366,
+          "lon": 82.282112,
+          "speed_kmh": 55.7,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1555.4
+        },
+        {
+          "timestamp": "2026-12-17T09:16:43+00:00",
+          "lat": 26.445229,
+          "lon": 82.282037,
+          "speed_kmh": 55.0,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1570.6
+        },
+        {
+          "timestamp": "2026-12-17T09:16:44+00:00",
+          "lat": 26.445103,
+          "lon": 82.28195,
+          "speed_kmh": 54.4,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1585.9
+        },
+        {
+          "timestamp": "2026-12-17T09:16:45+00:00",
+          "lat": 26.445014,
+          "lon": 82.281863,
+          "speed_kmh": 56.6,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1601.2
+        },
+        {
+          "timestamp": "2026-12-17T09:16:46+00:00",
+          "lat": 26.444882,
+          "lon": 82.281827,
+          "speed_kmh": 54.6,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1616.5
+        },
+        {
+          "timestamp": "2026-12-17T09:16:47+00:00",
+          "lat": 26.44478,
+          "lon": 82.281738,
+          "speed_kmh": 54.7,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1631.8
+        },
+        {
+          "timestamp": "2026-12-17T09:16:48+00:00",
+          "lat": 26.444669,
+          "lon": 82.281659,
+          "speed_kmh": 54.9,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1647.0
+        },
+        {
+          "timestamp": "2026-12-17T09:16:49+00:00",
+          "lat": 26.444522,
+          "lon": 82.281592,
+          "speed_kmh": 55.5,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1662.3
+        },
+        {
+          "timestamp": "2026-12-17T09:16:50+00:00",
+          "lat": 26.444393,
+          "lon": 82.281522,
+          "speed_kmh": 54.1,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1677.6
+        },
+        {
+          "timestamp": "2026-12-17T09:16:51+00:00",
+          "lat": 26.44429,
+          "lon": 82.281468,
+          "speed_kmh": 55.6,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1692.9
+        },
+        {
+          "timestamp": "2026-12-17T09:16:52+00:00",
+          "lat": 26.444135,
+          "lon": 82.281407,
+          "speed_kmh": 54.8,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1708.1
+        },
+        {
+          "timestamp": "2026-12-17T09:16:53+00:00",
+          "lat": 26.444013,
+          "lon": 82.28136,
+          "speed_kmh": 56.2,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1723.4
+        },
+        {
+          "timestamp": "2026-12-17T09:16:54+00:00",
+          "lat": 26.443881,
+          "lon": 82.281303,
+          "speed_kmh": 56.4,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1738.7
+        },
+        {
+          "timestamp": "2026-12-17T09:16:55+00:00",
+          "lat": 26.443761,
+          "lon": 82.281272,
+          "speed_kmh": 53.5,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1754.0
+        },
+        {
+          "timestamp": "2026-12-17T09:16:56+00:00",
+          "lat": 26.443611,
+          "lon": 82.281271,
+          "speed_kmh": 55.7,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1769.3
+        },
+        {
+          "timestamp": "2026-12-17T09:16:57+00:00",
+          "lat": 26.443456,
+          "lon": 82.281209,
+          "speed_kmh": 54.5,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1784.5
+        },
+        {
+          "timestamp": "2026-12-17T09:16:58+00:00",
+          "lat": 26.443333,
+          "lon": 82.281218,
+          "speed_kmh": 54.8,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1799.8
+        },
+        {
+          "timestamp": "2026-12-17T09:16:59+00:00",
+          "lat": 26.443218,
+          "lon": 82.281131,
+          "speed_kmh": 54.3,
+          "clean_speed_kmh": 55.0,
+          "dist_m": 1815.1
+        }
+      ]
+    },
+    {
+      "trip_id": "sim_demo_3_late_braker",
+      "vehicle_id": "SIM-VEH-03",
+      "rider_type": "late_braker",
+      "label": "tertiary \u2014 Late Braker (tertiary)",
+      "corridor_id": "c_906144236",
+      "simulated": true,
+      "points": [
+        {
+          "timestamp": "2026-12-17T09:30:00+00:00",
+          "lat": 26.446221,
+          "lon": 82.290927,
+          "speed_kmh": 40.4,
+          "clean_speed_kmh": 41.62,
+          "dist_m": 30.0
+        },
+        {
+          "timestamp": "2026-12-17T09:30:01+00:00",
+          "lat": 26.446275,
+          "lon": 82.290836,
+          "speed_kmh": 40.9,
+          "clean_speed_kmh": 41.62,
+          "dist_m": 41.6
+        },
+        {
+          "timestamp": "2026-12-17T09:30:02+00:00",
+          "lat": 26.446362,
+          "lon": 82.290721,
+          "speed_kmh": 41.5,
+          "clean_speed_kmh": 41.62,
+          "dist_m": 53.1
+        },
+        {
+          "timestamp": "2026-12-17T09:30:03+00:00",
+          "lat": 26.446424,
+          "lon": 82.290671,
+          "speed_kmh": 40.3,
+          "clean_speed_kmh": 41.62,
+          "dist_m": 64.7
+        },
+        {
+          "timestamp": "2026-12-17T09:30:04+00:00",
+          "lat": 26.446506,
+          "lon": 82.290566,
+          "speed_kmh": 41.0,
+          "clean_speed_kmh": 41.62,
+          "dist_m": 76.2
+        },
+        {
+          "timestamp": "2026-12-17T09:30:05+00:00",
+          "lat": 26.446586,
+          "lon": 82.290509,
+          "speed_kmh": 41.5,
+          "clean_speed_kmh": 41.62,
+          "dist_m": 87.8
+        },
+        {
+          "timestamp": "2026-12-17T09:30:06+00:00",
+          "lat": 26.446679,
+          "lon": 82.290463,
+          "speed_kmh": 42.6,
+          "clean_speed_kmh": 42.94,
+          "dist_m": 99.4
+        },
+        {
+          "timestamp": "2026-12-17T09:30:07+00:00",
+          "lat": 26.446782,
+          "lon": 82.290387,
+          "speed_kmh": 45.1,
+          "clean_speed_kmh": 45.73,
+          "dist_m": 111.3
+        },
+        {
+          "timestamp": "2026-12-17T09:30:08+00:00",
+          "lat": 26.446863,
+          "lon": 82.29037,
+          "speed_kmh": 47.3,
+          "clean_speed_kmh": 48.53,
+          "dist_m": 124.0
+        },
+        {
+          "timestamp": "2026-12-17T09:30:09+00:00",
+          "lat": 26.446965,
+          "lon": 82.290302,
+          "speed_kmh": 49.5,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 137.5
+        },
+        {
+          "timestamp": "2026-12-17T09:30:10+00:00",
+          "lat": 26.447082,
+          "lon": 82.290217,
+          "speed_kmh": 48.7,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 151.4
+        },
+        {
+          "timestamp": "2026-12-17T09:30:11+00:00",
+          "lat": 26.447185,
+          "lon": 82.290132,
+          "speed_kmh": 51.0,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 165.3
+        },
+        {
+          "timestamp": "2026-12-17T09:30:12+00:00",
+          "lat": 26.447322,
+          "lon": 82.290056,
+          "speed_kmh": 48.3,
+          "clean_speed_kmh": 49.61,
+          "dist_m": 179.2
+        },
+        {
+          "timestamp": "2026-12-17T09:30:13+00:00",
+          "lat": 26.447379,
+          "lon": 82.28997,
+          "speed_kmh": 44.9,
+          "clean_speed_kmh": 43.93,
+          "dist_m": 192.9
+        },
+        {
+          "timestamp": "2026-12-17T09:30:14+00:00",
+          "lat": 26.44749,
+          "lon": 82.289912,
+          "speed_kmh": 37.5,
+          "clean_speed_kmh": 38.15,
+          "dist_m": 205.1
+        },
+        {
+          "timestamp": "2026-12-17T09:30:15+00:00",
+          "lat": 26.447541,
+          "lon": 82.289837,
+          "speed_kmh": 39.1,
+          "clean_speed_kmh": 37.71,
+          "dist_m": 215.7
+        },
+        {
+          "timestamp": "2026-12-17T09:30:16+00:00",
+          "lat": 26.447646,
+          "lon": 82.289808,
+          "speed_kmh": 38.5,
+          "clean_speed_kmh": 37.71,
+          "dist_m": 226.2
+        },
+        {
+          "timestamp": "2026-12-17T09:30:17+00:00",
+          "lat": 26.447746,
+          "lon": 82.289769,
+          "speed_kmh": 36.4,
+          "clean_speed_kmh": 37.71,
+          "dist_m": 236.7
+        },
+        {
+          "timestamp": "2026-12-17T09:30:18+00:00",
+          "lat": 26.447815,
+          "lon": 82.289695,
+          "speed_kmh": 38.0,
+          "clean_speed_kmh": 37.71,
+          "dist_m": 247.2
+        },
+        {
+          "timestamp": "2026-12-17T09:30:19+00:00",
+          "lat": 26.447872,
+          "lon": 82.289644,
+          "speed_kmh": 37.8,
+          "clean_speed_kmh": 37.71,
+          "dist_m": 257.6
+        },
+        {
+          "timestamp": "2026-12-17T09:30:20+00:00",
+          "lat": 26.447944,
+          "lon": 82.289574,
+          "speed_kmh": 38.4,
+          "clean_speed_kmh": 37.71,
+          "dist_m": 268.1
+        },
+        {
+          "timestamp": "2026-12-17T09:30:21+00:00",
+          "lat": 26.447994,
+          "lon": 82.289457,
+          "speed_kmh": 39.2,
+          "clean_speed_kmh": 37.71,
+          "dist_m": 278.6
+        },
+        {
+          "timestamp": "2026-12-17T09:30:22+00:00",
+          "lat": 26.44804,
+          "lon": 82.289365,
+          "speed_kmh": 37.0,
+          "clean_speed_kmh": 37.71,
+          "dist_m": 289.1
+        },
+        {
+          "timestamp": "2026-12-17T09:30:23+00:00",
+          "lat": 26.448069,
+          "lon": 82.289272,
+          "speed_kmh": 37.1,
+          "clean_speed_kmh": 37.71,
+          "dist_m": 299.5
+        },
+        {
+          "timestamp": "2026-12-17T09:30:24+00:00",
+          "lat": 26.448083,
+          "lon": 82.289179,
+          "speed_kmh": 38.7,
+          "clean_speed_kmh": 39.33,
+          "dist_m": 310.0
+        },
+        {
+          "timestamp": "2026-12-17T09:30:25+00:00",
+          "lat": 26.448142,
+          "lon": 82.289061,
+          "speed_kmh": 42.4,
+          "clean_speed_kmh": 42.11,
+          "dist_m": 320.9
+        },
+        {
+          "timestamp": "2026-12-17T09:30:26+00:00",
+          "lat": 26.448147,
+          "lon": 82.288961,
+          "speed_kmh": 45.0,
+          "clean_speed_kmh": 44.9,
+          "dist_m": 332.6
+        },
+        {
+          "timestamp": "2026-12-17T09:30:27+00:00",
+          "lat": 26.448183,
+          "lon": 82.288816,
+          "speed_kmh": 48.4,
+          "clean_speed_kmh": 47.69,
+          "dist_m": 345.1
+        },
+        {
+          "timestamp": "2026-12-17T09:30:28+00:00",
+          "lat": 26.44824,
+          "lon": 82.288703,
+          "speed_kmh": 49.8,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 358.4
+        },
+        {
+          "timestamp": "2026-12-17T09:30:29+00:00",
+          "lat": 26.448264,
+          "lon": 82.288565,
+          "speed_kmh": 49.5,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 372.3
+        },
+        {
+          "timestamp": "2026-12-17T09:30:30+00:00",
+          "lat": 26.448285,
+          "lon": 82.288411,
+          "speed_kmh": 50.3,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 386.1
+        },
+        {
+          "timestamp": "2026-12-17T09:30:31+00:00",
+          "lat": 26.448284,
+          "lon": 82.288265,
+          "speed_kmh": 49.7,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 400.0
+        },
+        {
+          "timestamp": "2026-12-17T09:30:32+00:00",
+          "lat": 26.448291,
+          "lon": 82.288174,
+          "speed_kmh": 49.5,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 413.9
+        },
+        {
+          "timestamp": "2026-12-17T09:30:33+00:00",
+          "lat": 26.448319,
+          "lon": 82.288007,
+          "speed_kmh": 49.4,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 427.8
+        },
+        {
+          "timestamp": "2026-12-17T09:30:34+00:00",
+          "lat": 26.448369,
+          "lon": 82.287873,
+          "speed_kmh": 48.7,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 441.7
+        },
+        {
+          "timestamp": "2026-12-17T09:30:35+00:00",
+          "lat": 26.448428,
+          "lon": 82.287753,
+          "speed_kmh": 49.6,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 455.6
+        },
+        {
+          "timestamp": "2026-12-17T09:30:36+00:00",
+          "lat": 26.448497,
+          "lon": 82.287644,
+          "speed_kmh": 50.4,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 469.5
+        },
+        {
+          "timestamp": "2026-12-17T09:30:37+00:00",
+          "lat": 26.448579,
+          "lon": 82.28754,
+          "speed_kmh": 49.6,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 483.4
+        },
+        {
+          "timestamp": "2026-12-17T09:30:38+00:00",
+          "lat": 26.44867,
+          "lon": 82.287456,
+          "speed_kmh": 50.4,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 497.3
+        },
+        {
+          "timestamp": "2026-12-17T09:30:39+00:00",
+          "lat": 26.448745,
+          "lon": 82.287303,
+          "speed_kmh": 48.3,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 511.1
+        },
+        {
+          "timestamp": "2026-12-17T09:30:40+00:00",
+          "lat": 26.448846,
+          "lon": 82.287233,
+          "speed_kmh": 49.5,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 525.0
+        },
+        {
+          "timestamp": "2026-12-17T09:30:41+00:00",
+          "lat": 26.448926,
+          "lon": 82.287154,
+          "speed_kmh": 50.5,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 538.9
+        },
+        {
+          "timestamp": "2026-12-17T09:30:42+00:00",
+          "lat": 26.449028,
+          "lon": 82.287036,
+          "speed_kmh": 50.3,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 552.8
+        },
+        {
+          "timestamp": "2026-12-17T09:30:43+00:00",
+          "lat": 26.449113,
+          "lon": 82.286958,
+          "speed_kmh": 51.6,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 566.7
+        },
+        {
+          "timestamp": "2026-12-17T09:30:44+00:00",
+          "lat": 26.449176,
+          "lon": 82.28683,
+          "speed_kmh": 47.8,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 580.6
+        },
+        {
+          "timestamp": "2026-12-17T09:30:45+00:00",
+          "lat": 26.449223,
+          "lon": 82.286727,
+          "speed_kmh": 49.1,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 594.5
+        },
+        {
+          "timestamp": "2026-12-17T09:30:46+00:00",
+          "lat": 26.449286,
+          "lon": 82.286592,
+          "speed_kmh": 50.1,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 608.4
+        },
+        {
+          "timestamp": "2026-12-17T09:30:47+00:00",
+          "lat": 26.449335,
+          "lon": 82.286435,
+          "speed_kmh": 49.5,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 622.3
+        },
+        {
+          "timestamp": "2026-12-17T09:30:48+00:00",
+          "lat": 26.449419,
+          "lon": 82.286329,
+          "speed_kmh": 48.3,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 636.1
+        },
+        {
+          "timestamp": "2026-12-17T09:30:49+00:00",
+          "lat": 26.449496,
+          "lon": 82.286246,
+          "speed_kmh": 51.6,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 650.0
+        },
+        {
+          "timestamp": "2026-12-17T09:30:50+00:00",
+          "lat": 26.449549,
+          "lon": 82.286136,
+          "speed_kmh": 49.3,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 663.9
+        },
+        {
+          "timestamp": "2026-12-17T09:30:51+00:00",
+          "lat": 26.449655,
+          "lon": 82.286026,
+          "speed_kmh": 50.8,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 677.8
+        },
+        {
+          "timestamp": "2026-12-17T09:30:52+00:00",
+          "lat": 26.449727,
+          "lon": 82.285894,
+          "speed_kmh": 50.8,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 691.7
+        },
+        {
+          "timestamp": "2026-12-17T09:30:53+00:00",
+          "lat": 26.44983,
+          "lon": 82.285829,
+          "speed_kmh": 49.7,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 705.6
+        },
+        {
+          "timestamp": "2026-12-17T09:30:54+00:00",
+          "lat": 26.44991,
+          "lon": 82.285718,
+          "speed_kmh": 51.0,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 719.5
+        },
+        {
+          "timestamp": "2026-12-17T09:30:55+00:00",
+          "lat": 26.449983,
+          "lon": 82.285608,
+          "speed_kmh": 49.4,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 733.4
+        },
+        {
+          "timestamp": "2026-12-17T09:30:56+00:00",
+          "lat": 26.450033,
+          "lon": 82.285456,
+          "speed_kmh": 49.7,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 747.3
+        },
+        {
+          "timestamp": "2026-12-17T09:30:57+00:00",
+          "lat": 26.450006,
+          "lon": 82.285336,
+          "speed_kmh": 49.7,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 761.1
+        },
+        {
+          "timestamp": "2026-12-17T09:30:58+00:00",
+          "lat": 26.450022,
+          "lon": 82.285202,
+          "speed_kmh": 50.1,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 775.0
+        },
+        {
+          "timestamp": "2026-12-17T09:30:59+00:00",
+          "lat": 26.450069,
+          "lon": 82.285069,
+          "speed_kmh": 49.4,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 788.9
+        },
+        {
+          "timestamp": "2026-12-17T09:31:00+00:00",
+          "lat": 26.45013,
+          "lon": 82.284943,
+          "speed_kmh": 49.5,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 802.8
+        },
+        {
+          "timestamp": "2026-12-17T09:31:01+00:00",
+          "lat": 26.45017,
+          "lon": 82.284821,
+          "speed_kmh": 47.9,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 816.7
+        },
+        {
+          "timestamp": "2026-12-17T09:31:02+00:00",
+          "lat": 26.450203,
+          "lon": 82.284669,
+          "speed_kmh": 50.6,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 830.6
+        },
+        {
+          "timestamp": "2026-12-17T09:31:03+00:00",
+          "lat": 26.450264,
+          "lon": 82.284552,
+          "speed_kmh": 46.2,
+          "clean_speed_kmh": 45.69,
+          "dist_m": 844.5
+        },
+        {
+          "timestamp": "2026-12-17T09:31:04+00:00",
+          "lat": 26.450295,
+          "lon": 82.284421,
+          "speed_kmh": 39.0,
+          "clean_speed_kmh": 39.93,
+          "dist_m": 857.2
+        },
+        {
+          "timestamp": "2026-12-17T09:31:05+00:00",
+          "lat": 26.450339,
+          "lon": 82.284327,
+          "speed_kmh": 34.2,
+          "clean_speed_kmh": 34.1,
+          "dist_m": 868.3
+        },
+        {
+          "timestamp": "2026-12-17T09:31:06+00:00",
+          "lat": 26.45038,
+          "lon": 82.284231,
+          "speed_kmh": 30.1,
+          "clean_speed_kmh": 29.36,
+          "dist_m": 877.7
+        },
+        {
+          "timestamp": "2026-12-17T09:31:07+00:00",
+          "lat": 26.450403,
+          "lon": 82.284181,
+          "speed_kmh": 29.5,
+          "clean_speed_kmh": 29.36,
+          "dist_m": 885.9
+        },
+        {
+          "timestamp": "2026-12-17T09:31:08+00:00",
+          "lat": 26.450424,
+          "lon": 82.284093,
+          "speed_kmh": 28.8,
+          "clean_speed_kmh": 29.36,
+          "dist_m": 894.0
+        },
+        {
+          "timestamp": "2026-12-17T09:31:09+00:00",
+          "lat": 26.450454,
+          "lon": 82.284021,
+          "speed_kmh": 30.9,
+          "clean_speed_kmh": 29.36,
+          "dist_m": 902.2
+        },
+        {
+          "timestamp": "2026-12-17T09:31:10+00:00",
+          "lat": 26.450451,
+          "lon": 82.283925,
+          "speed_kmh": 29.7,
+          "clean_speed_kmh": 29.36,
+          "dist_m": 910.4
+        },
+        {
+          "timestamp": "2026-12-17T09:31:11+00:00",
+          "lat": 26.450459,
+          "lon": 82.283843,
+          "speed_kmh": 29.3,
+          "clean_speed_kmh": 29.36,
+          "dist_m": 918.5
+        },
+        {
+          "timestamp": "2026-12-17T09:31:12+00:00",
+          "lat": 26.450481,
+          "lon": 82.283759,
+          "speed_kmh": 29.5,
+          "clean_speed_kmh": 29.36,
+          "dist_m": 926.7
+        },
+        {
+          "timestamp": "2026-12-17T09:31:13+00:00",
+          "lat": 26.450484,
+          "lon": 82.283682,
+          "speed_kmh": 29.5,
+          "clean_speed_kmh": 29.36,
+          "dist_m": 934.8
+        },
+        {
+          "timestamp": "2026-12-17T09:31:14+00:00",
+          "lat": 26.450485,
+          "lon": 82.283604,
+          "speed_kmh": 28.4,
+          "clean_speed_kmh": 29.36,
+          "dist_m": 943.0
+        },
+        {
+          "timestamp": "2026-12-17T09:31:15+00:00",
+          "lat": 26.450479,
+          "lon": 82.283519,
+          "speed_kmh": 29.5,
+          "clean_speed_kmh": 29.36,
+          "dist_m": 951.1
+        },
+        {
+          "timestamp": "2026-12-17T09:31:16+00:00",
+          "lat": 26.450475,
+          "lon": 82.28343,
+          "speed_kmh": 30.0,
+          "clean_speed_kmh": 29.36,
+          "dist_m": 959.3
+        },
+        {
+          "timestamp": "2026-12-17T09:31:17+00:00",
+          "lat": 26.450409,
+          "lon": 82.283399,
+          "speed_kmh": 29.7,
+          "clean_speed_kmh": 29.36,
+          "dist_m": 967.4
+        },
+        {
+          "timestamp": "2026-12-17T09:31:18+00:00",
+          "lat": 26.450332,
+          "lon": 82.283336,
+          "speed_kmh": 29.2,
+          "clean_speed_kmh": 29.36,
+          "dist_m": 975.6
+        },
+        {
+          "timestamp": "2026-12-17T09:31:19+00:00",
+          "lat": 26.450276,
+          "lon": 82.283331,
+          "speed_kmh": 28.6,
+          "clean_speed_kmh": 29.36,
+          "dist_m": 983.8
+        },
+        {
+          "timestamp": "2026-12-17T09:31:20+00:00",
+          "lat": 26.450203,
+          "lon": 82.283299,
+          "speed_kmh": 28.5,
+          "clean_speed_kmh": 29.36,
+          "dist_m": 991.9
+        },
+        {
+          "timestamp": "2026-12-17T09:31:21+00:00",
+          "lat": 26.450138,
+          "lon": 82.283271,
+          "speed_kmh": 32.4,
+          "clean_speed_kmh": 31.43,
+          "dist_m": 1000.1
+        },
+        {
+          "timestamp": "2026-12-17T09:31:22+00:00",
+          "lat": 26.450075,
+          "lon": 82.283243,
+          "speed_kmh": 34.4,
+          "clean_speed_kmh": 34.19,
+          "dist_m": 1008.8
+        },
+        {
+          "timestamp": "2026-12-17T09:31:23+00:00",
+          "lat": 26.44998,
+          "lon": 82.283184,
+          "speed_kmh": 35.8,
+          "clean_speed_kmh": 36.96,
+          "dist_m": 1018.3
+        },
+        {
+          "timestamp": "2026-12-17T09:31:24+00:00",
+          "lat": 26.449896,
+          "lon": 82.283183,
+          "speed_kmh": 39.6,
+          "clean_speed_kmh": 39.74,
+          "dist_m": 1028.6
+        },
+        {
+          "timestamp": "2026-12-17T09:31:25+00:00",
+          "lat": 26.449815,
+          "lon": 82.283094,
+          "speed_kmh": 42.1,
+          "clean_speed_kmh": 42.52,
+          "dist_m": 1039.6
+        },
+        {
+          "timestamp": "2026-12-17T09:31:26+00:00",
+          "lat": 26.449713,
+          "lon": 82.283023,
+          "speed_kmh": 44.2,
+          "clean_speed_kmh": 45.31,
+          "dist_m": 1051.4
+        },
+        {
+          "timestamp": "2026-12-17T09:31:27+00:00",
+          "lat": 26.449615,
+          "lon": 82.282988,
+          "speed_kmh": 47.6,
+          "clean_speed_kmh": 48.1,
+          "dist_m": 1064.0
+        },
+        {
+          "timestamp": "2026-12-17T09:31:28+00:00",
+          "lat": 26.44951,
+          "lon": 82.282929,
+          "speed_kmh": 50.7,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1077.4
+        },
+        {
+          "timestamp": "2026-12-17T09:31:29+00:00",
+          "lat": 26.449408,
+          "lon": 82.282856,
+          "speed_kmh": 48.9,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1091.3
+        },
+        {
+          "timestamp": "2026-12-17T09:31:30+00:00",
+          "lat": 26.44929,
+          "lon": 82.282808,
+          "speed_kmh": 50.3,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1105.1
+        },
+        {
+          "timestamp": "2026-12-17T09:31:31+00:00",
+          "lat": 26.449171,
+          "lon": 82.282772,
+          "speed_kmh": 50.2,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1119.0
+        },
+        {
+          "timestamp": "2026-12-17T09:31:32+00:00",
+          "lat": 26.449066,
+          "lon": 82.282727,
+          "speed_kmh": 50.7,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1132.9
+        },
+        {
+          "timestamp": "2026-12-17T09:31:33+00:00",
+          "lat": 26.448916,
+          "lon": 82.282713,
+          "speed_kmh": 49.1,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1146.8
+        },
+        {
+          "timestamp": "2026-12-17T09:31:34+00:00",
+          "lat": 26.448803,
+          "lon": 82.282679,
+          "speed_kmh": 50.4,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1160.7
+        },
+        {
+          "timestamp": "2026-12-17T09:31:35+00:00",
+          "lat": 26.448694,
+          "lon": 82.282656,
+          "speed_kmh": 50.0,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1174.6
+        },
+        {
+          "timestamp": "2026-12-17T09:31:36+00:00",
+          "lat": 26.448552,
+          "lon": 82.282629,
+          "speed_kmh": 47.9,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1188.5
+        },
+        {
+          "timestamp": "2026-12-17T09:31:37+00:00",
+          "lat": 26.448427,
+          "lon": 82.282631,
+          "speed_kmh": 49.5,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1202.4
+        },
+        {
+          "timestamp": "2026-12-17T09:31:38+00:00",
+          "lat": 26.448304,
+          "lon": 82.282624,
+          "speed_kmh": 49.5,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1216.3
+        },
+        {
+          "timestamp": "2026-12-17T09:31:39+00:00",
+          "lat": 26.448197,
+          "lon": 82.282642,
+          "speed_kmh": 49.1,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1230.1
+        },
+        {
+          "timestamp": "2026-12-17T09:31:40+00:00",
+          "lat": 26.448042,
+          "lon": 82.282645,
+          "speed_kmh": 49.3,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1244.0
+        },
+        {
+          "timestamp": "2026-12-17T09:31:41+00:00",
+          "lat": 26.447914,
+          "lon": 82.282682,
+          "speed_kmh": 50.5,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1257.9
+        },
+        {
+          "timestamp": "2026-12-17T09:31:42+00:00",
+          "lat": 26.447817,
+          "lon": 82.282685,
+          "speed_kmh": 49.9,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1271.8
+        },
+        {
+          "timestamp": "2026-12-17T09:31:43+00:00",
+          "lat": 26.447688,
+          "lon": 82.282753,
+          "speed_kmh": 49.9,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1285.7
+        },
+        {
+          "timestamp": "2026-12-17T09:31:44+00:00",
+          "lat": 26.447571,
+          "lon": 82.282755,
+          "speed_kmh": 49.3,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1299.6
+        },
+        {
+          "timestamp": "2026-12-17T09:31:45+00:00",
+          "lat": 26.447453,
+          "lon": 82.282716,
+          "speed_kmh": 50.7,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1313.5
+        },
+        {
+          "timestamp": "2026-12-17T09:31:46+00:00",
+          "lat": 26.447331,
+          "lon": 82.282656,
+          "speed_kmh": 50.3,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1327.4
+        },
+        {
+          "timestamp": "2026-12-17T09:31:47+00:00",
+          "lat": 26.447217,
+          "lon": 82.282616,
+          "speed_kmh": 50.0,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1341.3
+        },
+        {
+          "timestamp": "2026-12-17T09:31:48+00:00",
+          "lat": 26.447093,
+          "lon": 82.28256,
+          "speed_kmh": 50.4,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1355.1
+        },
+        {
+          "timestamp": "2026-12-17T09:31:49+00:00",
+          "lat": 26.446998,
+          "lon": 82.282505,
+          "speed_kmh": 50.2,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1369.0
+        },
+        {
+          "timestamp": "2026-12-17T09:31:50+00:00",
+          "lat": 26.446873,
+          "lon": 82.282451,
+          "speed_kmh": 50.1,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1382.9
+        },
+        {
+          "timestamp": "2026-12-17T09:31:51+00:00",
+          "lat": 26.446766,
+          "lon": 82.282424,
+          "speed_kmh": 49.7,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1396.8
+        },
+        {
+          "timestamp": "2026-12-17T09:31:52+00:00",
+          "lat": 26.446628,
+          "lon": 82.282363,
+          "speed_kmh": 49.2,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1410.7
+        },
+        {
+          "timestamp": "2026-12-17T09:31:53+00:00",
+          "lat": 26.446515,
+          "lon": 82.282339,
+          "speed_kmh": 50.0,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1424.6
+        },
+        {
+          "timestamp": "2026-12-17T09:31:54+00:00",
+          "lat": 26.446381,
+          "lon": 82.282321,
+          "speed_kmh": 50.3,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1438.5
+        },
+        {
+          "timestamp": "2026-12-17T09:31:55+00:00",
+          "lat": 26.446253,
+          "lon": 82.282305,
+          "speed_kmh": 49.9,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1452.4
+        },
+        {
+          "timestamp": "2026-12-17T09:31:56+00:00",
+          "lat": 26.446129,
+          "lon": 82.282298,
+          "speed_kmh": 50.7,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1466.3
+        },
+        {
+          "timestamp": "2026-12-17T09:31:57+00:00",
+          "lat": 26.446017,
+          "lon": 82.282291,
+          "speed_kmh": 50.1,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1480.1
+        },
+        {
+          "timestamp": "2026-12-17T09:31:58+00:00",
+          "lat": 26.445893,
+          "lon": 82.282269,
+          "speed_kmh": 50.7,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1494.0
+        },
+        {
+          "timestamp": "2026-12-17T09:31:59+00:00",
+          "lat": 26.445769,
+          "lon": 82.282272,
+          "speed_kmh": 49.2,
+          "clean_speed_kmh": 48.88,
+          "dist_m": 1507.9
+        },
+        {
+          "timestamp": "2026-12-17T09:32:00+00:00",
+          "lat": 26.445645,
+          "lon": 82.282235,
+          "speed_kmh": 48.0,
+          "clean_speed_kmh": 48.88,
+          "dist_m": 1521.5
+        },
+        {
+          "timestamp": "2026-12-17T09:32:01+00:00",
+          "lat": 26.445516,
+          "lon": 82.282194,
+          "speed_kmh": 50.3,
+          "clean_speed_kmh": 48.88,
+          "dist_m": 1535.1
+        },
+        {
+          "timestamp": "2026-12-17T09:32:02+00:00",
+          "lat": 26.445417,
+          "lon": 82.282157,
+          "speed_kmh": 48.9,
+          "clean_speed_kmh": 48.88,
+          "dist_m": 1548.7
+        },
+        {
+          "timestamp": "2026-12-17T09:32:03+00:00",
+          "lat": 26.445299,
+          "lon": 82.282101,
+          "speed_kmh": 48.0,
+          "clean_speed_kmh": 48.88,
+          "dist_m": 1562.2
+        },
+        {
+          "timestamp": "2026-12-17T09:32:04+00:00",
+          "lat": 26.445201,
+          "lon": 82.282003,
+          "speed_kmh": 48.5,
+          "clean_speed_kmh": 49.26,
+          "dist_m": 1575.8
+        },
+        {
+          "timestamp": "2026-12-17T09:32:05+00:00",
+          "lat": 26.4451,
+          "lon": 82.281942,
+          "speed_kmh": 49.3,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1589.5
+        },
+        {
+          "timestamp": "2026-12-17T09:32:06+00:00",
+          "lat": 26.444976,
+          "lon": 82.281889,
+          "speed_kmh": 49.0,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1603.4
+        },
+        {
+          "timestamp": "2026-12-17T09:32:07+00:00",
+          "lat": 26.44488,
+          "lon": 82.281806,
+          "speed_kmh": 50.3,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1617.3
+        },
+        {
+          "timestamp": "2026-12-17T09:32:08+00:00",
+          "lat": 26.444762,
+          "lon": 82.281725,
+          "speed_kmh": 49.5,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1631.2
+        },
+        {
+          "timestamp": "2026-12-17T09:32:09+00:00",
+          "lat": 26.444667,
+          "lon": 82.281661,
+          "speed_kmh": 49.6,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1645.0
+        },
+        {
+          "timestamp": "2026-12-17T09:32:10+00:00",
+          "lat": 26.444554,
+          "lon": 82.281621,
+          "speed_kmh": 50.8,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1658.9
+        },
+        {
+          "timestamp": "2026-12-17T09:32:11+00:00",
+          "lat": 26.444443,
+          "lon": 82.281565,
+          "speed_kmh": 50.6,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1672.8
+        },
+        {
+          "timestamp": "2026-12-17T09:32:12+00:00",
+          "lat": 26.444318,
+          "lon": 82.28149,
+          "speed_kmh": 48.5,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1686.7
+        },
+        {
+          "timestamp": "2026-12-17T09:32:13+00:00",
+          "lat": 26.444199,
+          "lon": 82.281443,
+          "speed_kmh": 50.3,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1700.6
+        },
+        {
+          "timestamp": "2026-12-17T09:32:14+00:00",
+          "lat": 26.444078,
+          "lon": 82.281388,
+          "speed_kmh": 49.2,
+          "clean_speed_kmh": 50.0,
+          "dist_m": 1714.5
+        },
+        {
+          "timestamp": "2026-12-17T09:32:15+00:00",
+          "lat": 26.44397,
+          "lon": 82.281332,
+          "speed_kmh": 50.0,
+          "clean_speed_kmh": 49.87,
+          "dist_m": 1728.4
+        },
+        {
+          "timestamp": "2026-12-17T09:32:16+00:00",
+          "lat": 26.443853,
+          "lon": 82.281301,
+          "speed_kmh": 42.9,
+          "clean_speed_kmh": 44.24,
+          "dist_m": 1742.2
+        },
+        {
+          "timestamp": "2026-12-17T09:32:17+00:00",
+          "lat": 26.443751,
+          "lon": 82.281269,
+          "speed_kmh": 37.4,
+          "clean_speed_kmh": 38.46,
+          "dist_m": 1754.5
+        },
+        {
+          "timestamp": "2026-12-17T09:32:18+00:00",
+          "lat": 26.443633,
+          "lon": 82.281272,
+          "speed_kmh": 36.6,
+          "clean_speed_kmh": 37.71,
+          "dist_m": 1765.2
+        },
+        {
+          "timestamp": "2026-12-17T09:32:19+00:00",
+          "lat": 26.443551,
+          "lon": 82.281257,
+          "speed_kmh": 38.5,
+          "clean_speed_kmh": 37.71,
+          "dist_m": 1775.7
+        },
+        {
+          "timestamp": "2026-12-17T09:32:20+00:00",
+          "lat": 26.44346,
+          "lon": 82.28125,
+          "speed_kmh": 38.3,
+          "clean_speed_kmh": 37.71,
+          "dist_m": 1786.2
+        },
+        {
+          "timestamp": "2026-12-17T09:32:21+00:00",
+          "lat": 26.443375,
+          "lon": 82.281239,
+          "speed_kmh": 37.4,
+          "clean_speed_kmh": 37.71,
+          "dist_m": 1796.6
+        },
+        {
+          "timestamp": "2026-12-17T09:32:22+00:00",
+          "lat": 26.443303,
+          "lon": 82.281198,
+          "speed_kmh": 38.2,
+          "clean_speed_kmh": 37.71,
+          "dist_m": 1807.1
+        },
+        {
+          "timestamp": "2026-12-17T09:32:23+00:00",
+          "lat": 26.443214,
+          "lon": 82.281152,
+          "speed_kmh": 38.4,
+          "clean_speed_kmh": 37.71,
+          "dist_m": 1817.6
+        },
+        {
+          "timestamp": "2026-12-17T09:32:24+00:00",
+          "lat": 26.443117,
+          "lon": 82.281053,
+          "speed_kmh": 37.7,
+          "clean_speed_kmh": 37.71,
+          "dist_m": 1828.1
+        }
+      ]
+    }
+  ]
+}

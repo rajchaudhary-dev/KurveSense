@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KurveSense — Braking Hotspots &amp; Authority Report</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    crossorigin=""
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>KurveSense</h1>
+      <span id="simBadge" class="sim-badge">SIMULATED DATA</span>
+      <span class="pill">Hard Braking Hotspots</span>
+    </div>
+    <nav>
+      <a href="index.html">Drive</a>
+      <a href="hotspots.html" class="active">Hotspots</a>
+    </nav>
+  </header>
+
+  <main>
+    <div id="map"></div>
+
+    <aside class="sidebar">
+      <div id="printWatermark" class="print-watermark active">
+        SIMULATED DATA — NOT FOR OFFICIAL AUTHORITY SUBMISSION
+      </div>
+
+      <div class="controls-box">
+        <div style="font-weight:700;font-size:0.95rem;">Unsafe Braking Sites</div>
+        <div id="simAccuracyText" class="note">Loading simulation accuracy...</div>
+        <div class="note">
+          Note: 1 Hz GPS smooths short braking and will miss some events. Flagged when &ge;3 distinct vehicles brake &ge;3 m/s&sup2; within 50 m, same direction, within 30 days.
+        </div>
+      </div>
+
+      <div class="controls-box no-print">
+        <label class="row" style="font-size:0.82rem;cursor:pointer;">
+          <input type="checkbox" id="chkRealPvs" checked />
+          Include real Brazil PVS trips (4 trips, 1 Hz GPS)
+        </label>
+        <div style="font-size:0.8rem;color:var(--muted);">Upload real GPS trip (CSV or GPX):</div>
+        <input id="fileInput" type="file" accept=".csv,.gpx" multiple />
+        <div class="row">
+          <button id="btnCsv" class="primary">Download CSV</button>
+          <button id="btnPrint">Print / PDF</button>
+          <button id="btnClearUploads">Clear Uploads</button>
+        </div>
+      </div>
+
+      <div id="hotspotList" style="display:flex;flex-direction:column;gap:0.65rem;"></div>
+    </aside>
+  </main>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    crossorigin=""
+  ></script>
+  <script src="js/hotspots.js"></script>
+</body>
+</html>

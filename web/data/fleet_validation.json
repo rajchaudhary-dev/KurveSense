@@ -1,0 +1,13 @@
+{
+  "label": "Simulation accuracy (1 Hz GPS noise, not real-world accuracy)",
+  "vehicles": 35,
+  "trips": 70,
+  "hard_braking_events": 26,
+  "injected_sites": 4,
+  "flagged_hotspots": 4,
+  "true_positives": 4,
+  "false_negatives": 0,
+  "false_positives": 0,
+  "precision": 1.0,
+  "recall": 1.0
+}
