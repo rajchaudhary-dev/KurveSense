@@ -155,12 +155,11 @@ def simulate_trip_on_corridor(
         t_sec += 1
 
     road_label = corr["ref"] or corr["name"] or corr["highway"]
-    rider_label = rider_type.replace("_", " ").title()
     return {
         "trip_id": trip_id,
         "vehicle_id": vehicle_id,
         "rider_type": rider_type,
-        "label": f"{road_label} — {rider_label} ({corr['highway']})",
+        "label": f"Ambedkar Nagar ({road_label})",
         "corridor_id": corr["corridor_id"],
         "simulated": True,
         "points": points,

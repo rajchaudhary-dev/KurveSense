@@ -490,13 +490,6 @@ function selectTrip(trip) {
   }
 
   document.getElementById("simBadge").classList.toggle("hidden", !trip.simulated);
-  const riderBadge = document.getElementById("riderBadge");
-  if (trip.rider_type) {
-    riderBadge.textContent = `Rider: ${trip.rider_type.replace("_", " ").replace(/\b\w/g, (c) => c.toUpperCase())}`;
-    riderBadge.classList.remove("hidden");
-  } else {
-    riderBadge.classList.add("hidden");
-  }
 
   // Create trip only works with India context (graph + origin match)
   const createBtn = document.getElementById("btnCreateTrip");
@@ -912,7 +905,7 @@ function handleCreateMapClick(e) {
     if (state.previewLine) state.map.removeLayer(state.previewLine);
     state.previewLine = L.polyline(latlngs, { color: "#22c55e", weight: 5, dashArray: "6 6" }).addTo(state.map);
     document.getElementById("btnGenerateTrip").disabled = false;
-    statusEl.textContent = `Route ready (${route.length} nodes). Choose rider type and click Generate & Load.`;
+    statusEl.textContent = `Route ready (${route.length} nodes). Click Generate & Load.`;
   } else {
     clearCreateTrip();
     handleCreateMapClick(e);
@@ -921,7 +914,7 @@ function handleCreateMapClick(e) {
 
 function generateAndLoadCreatedTrip() {
   if (!state.createRoute || state.createRoute.length < 2) return;
-  const riderType = document.getElementById("createRiderSelect").value;
+  const riderType = "normal";
   const simCfg = state.cfg.simulator;
   const rng = mulberry32(simCfg.seed);
 
@@ -1043,9 +1036,8 @@ function generateAndLoadCreatedTrip() {
 
   const trip = {
     trip_id: `custom_${Date.now()}`,
-    vehicle_id: `SIM-CUSTOM-${riderType.toUpperCase()}`,
-    rider_type: riderType,
-    label: `Custom Trip — ${riderType.replace("_", " ")} (${(cum / 1000).toFixed(2)} km)`,
+    vehicle_id: "SIM-CUSTOM",
+    label: `Custom Trip (${(cum / 1000).toFixed(2)} km)`,
     simulated: true,
     exclude_from_hotspots: true,
     points,

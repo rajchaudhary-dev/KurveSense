@@ -20,7 +20,6 @@
     <div class="brand">
       <h1>KurveSense</h1>
       <span id="simBadge" class="sim-badge">SIMULATED DATA</span>
-      <span id="riderBadge" class="pill hidden">Rider: --</span>
       <span id="modeBadge" class="pill">Mode: Dry (f=0.15)</span>
     </div>
     <nav aria-label="Primary pages">
@@ -95,14 +94,6 @@
         </div>
         <div id="createTripBox" style="display:none;flex-direction:column;gap:8px;">
           <div id="createStatus" class="note">Click Start point on map (within 100 m of a road).</div>
-          <div class="row">
-            <label for="createRiderSelect" class="note">Rider</label>
-            <select id="createRiderSelect" style="flex:1;">
-              <option value="normal">Normal (70% mix)</option>
-              <option value="late_braker">Late braker (20% mix)</option>
-              <option value="overspeeder">Overspeeder (10% mix)</option>
-            </select>
-          </div>
           <div class="row">
             <button id="btnGenerateTrip" class="primary" disabled>Generate &amp; Load</button>
             <button id="btnClearCreate">Clear</button>

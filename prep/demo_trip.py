@@ -43,26 +43,26 @@ def generate_demo_trips(seed: int | None = None) -> list[dict[str, Any]]:
     if not scored:
         return []
 
-    top_cid = scored[0][2]
-    top_corr = corridors[top_cid]
-    top_bends = bends_by_corr.get(top_cid, [])
-    hi_bends = [b for b in top_bends if b["confidence"] == "normal"]
-    mid_d = hi_bends[len(hi_bends) // 2]["apex_dist_m"] if hi_bends else top_corr["length_m"] / 2
-    start_d = max(0.0, mid_d - 900.0)
-    end_d = min(top_corr["length_m"], mid_d + 900.0)
-
-    # Fixed known hotspot bend(s) for late brakers
-    fixed_hotspot_ids = {hi_bends[0]["bend_id"]} if hi_bends else set()
-
     base_time = datetime(2026, 12, 17, 9, 0, 0, tzinfo=timezone.utc)
     trips: list[dict[str, Any]] = []
-    for idx, rider_type in enumerate(["normal", "overspeeder", "late_braker"]):
+    rider_types = ["normal", "overspeeder", "late_braker"]
+
+    for idx, (_, _, cid) in enumerate(scored[:3]):
+        corr = corridors[cid]
+        cbends = bends_by_corr.get(cid, [])
+        hi_bends = [b for b in cbends if b["confidence"] == "normal"]
+        mid_d = hi_bends[len(hi_bends) // 2]["apex_dist_m"] if hi_bends else corr["length_m"] / 2
+        start_d = max(0.0, mid_d - 900.0)
+        end_d = min(corr["length_m"], mid_d + 900.0)
+        fixed_hotspot_ids = {hi_bends[0]["bend_id"]} if hi_bends else set()
+        rider_type = rider_types[idx % len(rider_types)]
+
         trip = simulate_trip_on_corridor(
-            corr=top_corr,
-            cbends=top_bends,
+            corr=corr,
+            cbends=cbends,
             origin=origin,
             rider_type=rider_type,
-            trip_id=f"sim_demo_{idx + 1}_{rider_type}",
+            trip_id=f"sim_demo_{idx + 1}_{cid}",
             vehicle_id=f"SIM-VEH-{idx + 1:02d}",
             cfg=cfg,
             rng=rng,
@@ -71,6 +71,8 @@ def generate_demo_trips(seed: int | None = None) -> list[dict[str, Any]]:
             late_brake_bend_ids=fixed_hotspot_ids if rider_type == "late_braker" else None,
             base_time=base_time + timedelta(minutes=15 * idx),
         )
+        road_name = corr["ref"] or corr["name"] or corr["highway"]
+        trip["label"] = f"Ambedkar Nagar {idx + 1}: {road_name} ({corr['highway']}, {len(hi_bends)} bends)"
         trips.append(trip)
 
     return trips
