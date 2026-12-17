@@ -45,10 +45,13 @@
       </div>
 
       <div class="controls-box no-print">
-        <label class="row" style="font-size:13px;cursor:pointer;">
-          <input type="checkbox" id="chkRealPvs" checked />
-          Include real Brazil PVS trips (4 trips, 1 Hz GPS)
-        </label>
+        <div class="row">
+          <label for="datasetSelect" class="note" style="min-width:52px;">Dataset</label>
+          <select id="datasetSelect" style="flex:1;">
+            <option value="brazil" selected>Real Brazil PVS (4 trips, 1 Hz GPS)</option>
+            <option value="ambedkar">Simulated Ambedkar Nagar (35 vehicles, 30 days)</option>
+          </select>
+        </div>
         <div class="note">Upload real GPS trip (CSV or GPX)</div>
         <input id="fileInput" type="file" accept=".csv,.gpx" multiple />
         <div class="row">

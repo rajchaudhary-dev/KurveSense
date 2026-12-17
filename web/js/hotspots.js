@@ -198,24 +198,34 @@ function buildEmailHref(h) {
 }
 
 function recomputeAndRender() {
-  const useRealPvs = document.getElementById("chkRealPvs").checked;
+  const dataset = document.getElementById("datasetSelect").value;
+  const isAmbedkar = dataset === "ambedkar";
   const trips = [];
-  if (useRealPvs && state.realTrips) trips.push(...state.realTrips.trips);
+  if (!isAmbedkar && state.realTrips) trips.push(...state.realTrips.trips);
+  if (isAmbedkar && state.fleet) trips.push(...state.fleet.trips);
   for (const t of state.uploadedTrips) {
     trips.push(t);
   }
 
+  if (isAmbedkar && state.fleetVal) {
+    document.getElementById("simAccuracyText").textContent =
+      `Simulation accuracy (1 Hz GPS noise, not real-world): found ${state.fleetVal.true_positives}/${state.fleetVal.injected_sites} known sites, ${state.fleetVal.false_positives} false flags (${state.fleetVal.hard_braking_events} events across ${state.fleetVal.vehicles} vehicles).`;
+  } else {
+    document.getElementById("simAccuracyText").textContent =
+      "Real Brazil PVS trips: 4 trips, 4741 GPS points, 5 hard-braking events detected (validation/real_braking_check.md).";
+  }
+
   const events = detectHardBraking(trips);
   state.hotspots = clusterHotspots(events);
-  const anySim = state.hotspots.some((h) => h.simulated);
+  const anySim = isAmbedkar || state.hotspots.some((h) => h.simulated);
 
   document.getElementById("simBadge").classList.toggle("hidden", !anySim);
   document.getElementById("printWatermark").classList.toggle("active", anySim);
 
   state.layerGroup.clearLayers();
-  if (useRealPvs && state.realTrips) {
+  if (!isAmbedkar && state.realTrips) {
     for (const rt of state.realTrips.trips) {
-      L.polyline(rt.points.map((p) => [p.lat, p.lon]), { color: "#38bdf8", weight: 3, opacity: 0.6 }).addTo(state.layerGroup);
+      L.polyline(rt.points.map((p) => [p.lat, p.lon]), { color: "#1a73e8", weight: 3, opacity: 0.65 }).addTo(state.layerGroup);
     }
   }
   for (const ev of events) {
@@ -356,12 +366,14 @@ function parseCsvUpload(text, name) {
 }
 
 async function init() {
-  const [cfg, roads, bends, junctions, realTrips] = await Promise.all([
+  const [cfg, roads, bends, junctions, realTrips, fleet, fleetVal] = await Promise.all([
     fetch("data/config.json").then((r) => r.json()),
     fetch("data/roads.json").then((r) => r.json()),
     fetch("data/bends.json").then((r) => r.json()),
     fetch("data/junctions.json").then((r) => r.json()),
     fetch("data/real_trips.json").then((r) => (r.ok ? r.json() : { trips: [] })).catch(() => ({ trips: [] })),
+    fetch("data/fleet_trips.json").then((r) => (r.ok ? r.json() : { trips: [] })).catch(() => ({ trips: [] })),
+    fetch("data/fleet_validation.json").then((r) => (r.ok ? r.json() : null)).catch(() => null),
   ]);
 
   state.cfg = cfg;
@@ -369,6 +381,8 @@ async function init() {
   state.bends = bends.bends;
   state.junctions = junctions.junctions;
   state.realTrips = realTrips;
+  state.fleet = fleet;
+  state.fleetVal = fleetVal;
   state.uploadedTrips = loadUploadedTrips();
 
   document.getElementById("simAccuracyText").textContent =
@@ -384,7 +398,7 @@ async function init() {
   }
   state.layerGroup = L.layerGroup().addTo(state.map);
 
-  document.getElementById("chkRealPvs").addEventListener("change", recomputeAndRender);
+  document.getElementById("datasetSelect").addEventListener("change", recomputeAndRender);
   document.getElementById("btnCsv").addEventListener("click", downloadCsv);
   document.getElementById("btnPrint").addEventListener("click", () => window.print());
   document.getElementById("btnClearUploads").addEventListener("click", () => {
