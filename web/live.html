@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live — KurveSense</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    crossorigin=""
+  />
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400;500&display=block" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>KurveSense</h1>
+      <span id="liveBadge" class="pill">GPS: Standby</span>
+    </div>
+    <nav aria-label="Primary pages">
+      <a href="live.html" aria-current="page" class="active">Live</a>
+      <a href="index.html">Drive</a>
+      <a href="hotspots.html">Hotspots</a>
+    </nav>
+  </header>
+
+  <main>
+    <div id="map" aria-label="Live driving map">
+      <div id="mapNotice" class="map-notice hidden" role="status"></div>
+    </div>
+
+    <aside class="sidebar" aria-label="Live driving telemetry and controls">
+      <div id="outsideNotice" class="status-card amber hidden" role="status">
+        <div class="status-label">Coverage &amp; 2 km Live OSM</div>
+        <div id="outsideTitle" class="status-headline" style="font-size:15px;">Outside covered area</div>
+        <div id="outsideSub" class="status-sub">Processing 2 km radius around your live location...</div>
+      </div>
+
+      <div id="statusCard" class="status-card green" role="status">
+        <div class="status-label">Live Curve Advisory</div>
+        <div id="statusHeadline" class="status-headline">Connecting GPS...</div>
+        <div id="statusSub" class="status-sub">Live GPS and Open-Meteo weather are starting automatically.</div>
+      </div>
+
+      <div class="metrics-grid">
+        <div class="metric">
+          <div class="label">Current Speed</div>
+          <div id="valSpeed" class="value">-- km/h</div>
+        </div>
+        <div class="metric">
+          <div class="label">Safe Bend Speed</div>
+          <div id="valSafeSpeed" class="value">-- km/h</div>
+        </div>
+        <div class="metric">
+          <div class="label">Distance to Bend</div>
+          <div id="valDist" class="value">-- m</div>
+        </div>
+        <div class="metric">
+          <div class="label">Bend Radius</div>
+          <div id="valRadius" class="value">-- m</div>
+        </div>
+      </div>
+
+      <div id="alertBadges" class="badges"></div>
+
+      <div class="controls-box">
+        <div class="row">
+          <button id="btnVoice" type="button" style="flex:1;">
+            <span class="material-symbols-outlined" aria-hidden="true">volume_up</span>
+            Enable voice &amp; keep awake
+          </button>
+          <button id="btnRecenter" type="button" title="Center map on GPS">Center</button>
+        </div>
+        <div id="gpsStatus" class="note">GPS: acquiring live position...</div>
+      </div>
+
+      <div class="controls-box">
+        <div class="row" style="justify-content:space-between;">
+          <div>
+            <div class="section-title">Live weather</div>
+            <div id="weatherStatus" class="note">Fetching live weather from Open-Meteo...</div>
+          </div>
+          <span id="weatherPill" class="pill">Live: --</span>
+        </div>
+      </div>
+
+      <div class="controls-box">
+        <div class="row" style="justify-content:space-between;">
+          <div>
+            <div class="section-title">Trip recording</div>
+            <div id="recordCount" class="note">0 GPS points recorded</div>
+          </div>
+          <button id="btnDownloadCsv" type="button" disabled>Download CSV</button>
+        </div>
+        <div id="roadInfo" class="note">Road: --</div>
+        <div class="note">
+          Uses your device GPS, Open-Meteo precipitation data, and OpenStreetMap road geometry. Requires HTTPS or localhost.
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    crossorigin=""
+  ></script>
+  <script src="js/live.js"></script>
+</body>
+</html>
