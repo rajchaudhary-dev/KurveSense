@@ -740,8 +740,6 @@ async function init() {
     state.mode = mode;
     document.getElementById("btnDry").classList.toggle("toggle-active", mode === "dry");
     document.getElementById("btnWet").classList.toggle("toggle-active", mode === "wet");
-    const f = state.cfg.bend_friction_f[mode];
-    document.getElementById("modeBadge").textContent = `Mode: ${mode === "dry" ? "Dry" : "Wet"} (f=${f})`;
     updateFrame();
   };
   document.getElementById("btnDry").addEventListener("click", () => setMode("dry"));
