@@ -1,5 +1,6 @@
 """Fetch OSM roads around the Brazil PVS trips and export bends/junctions for Drive replay."""
 
+import csv
 import json
 import math
 from typing import Any
@@ -20,11 +21,13 @@ def main() -> None:
         "residential": 30,
     }
     data_dir = ROOT_DIR / "web" / "data"
-    with open(data_dir / "real_trips.json", "r", encoding="utf-8") as f:
-        real_trips = json.load(f)["trips"]
-
-    lats = [p["lat"] for t in real_trips for p in t["points"]]
-    lons = [p["lon"] for t in real_trips for p in t["points"]]
+    lats: list[float] = []
+    lons: list[float] = []
+    for csv_path in sorted((data_dir / "pvs_original").glob("*/dataset_gps.csv")):
+        with open(csv_path, "r", encoding="utf-8") as f:
+            for row in csv.DictReader(f):
+                lats.append(float(row["latitude"]))
+                lons.append(float(row["longitude"]))
     pad = 0.015
     s, w, n, e = min(lats) - pad, min(lons) - pad, max(lats) + pad, max(lons) + pad
 

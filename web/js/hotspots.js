@@ -210,9 +210,12 @@ function recomputeAndRender() {
   if (isAmbedkar && state.fleetVal) {
     document.getElementById("simAccuracyText").textContent =
       `Simulation accuracy (1 Hz GPS noise, not real-world): found ${state.fleetVal.true_positives}/${state.fleetVal.injected_sites} known sites, ${state.fleetVal.false_positives} false flags (${state.fleetVal.hard_braking_events} events across ${state.fleetVal.vehicles} vehicles).`;
+  } else if (state.realTrips && state.realTrips.missing) {
+    document.getElementById("simAccuracyText").textContent = "Download PVS first (see README)";
   } else {
+    const ptsCount = (state.realTrips?.trips || []).reduce((s, t) => s + t.points.length, 0);
     document.getElementById("simAccuracyText").textContent =
-      "Real Brazil PVS trips: 4 trips, 4741 GPS points, 5 hard-braking events detected (validation/real_braking_check.md).";
+      `Real Brazil PVS trips: ${(state.realTrips?.trips || []).length} trips, ${ptsCount} GPS points (loaded in memory from dataset_gps.csv).`;
   }
 
   const events = detectHardBraking(trips);
@@ -371,7 +374,7 @@ async function init() {
     fetch("data/roads.json").then((r) => r.json()),
     fetch("data/bends.json").then((r) => r.json()),
     fetch("data/junctions.json").then((r) => r.json()),
-    fetch("data/real_trips.json").then((r) => (r.ok ? r.json() : { trips: [] })).catch(() => ({ trips: [] })),
+    loadOriginalPvsTrips(),
     fetch("data/fleet_trips.json").then((r) => (r.ok ? r.json() : { trips: [] })).catch(() => ({ trips: [] })),
     fetch("data/fleet_validation.json").then((r) => (r.ok ? r.json() : null)).catch(() => null),
   ]);

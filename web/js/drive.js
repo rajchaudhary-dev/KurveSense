@@ -643,7 +643,7 @@ async function init() {
     fetch("data/junctions.json" + bust).then((r) => r.json()),
     fetch("data/graph.json" + bust).then((r) => r.json()),
     fetch("data/sample_trips.json" + bust).then((r) => r.json()),
-    fetch("data/real_trips.json" + bust).then((r) => (r.ok ? r.json() : { trips: [] })).catch(() => ({ trips: [] })),
+    loadOriginalPvsTrips(),
     fetch("data/real_osm.json" + bust).then((r) => (r.ok ? r.json() : null)).catch(() => null),
   ]);
 
@@ -705,6 +705,9 @@ async function init() {
   }).addTo(state.map);
 
   state.trips = [...samples.trips, ...(realData.trips || [])];
+  if (realData.missing) {
+    document.getElementById("roadInfo").textContent = "Real PVS unavailable: Download PVS first (see README)";
+  }
   const sel = document.getElementById("tripSelect");
   state.trips.forEach((t, i) => {
     const opt = document.createElement("option");
